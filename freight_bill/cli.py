@@ -146,6 +146,8 @@ def cmd_demo(args: argparse.Namespace) -> int:
         shutil.copyfile(LEDGER_PATH, ledger_copy)
     args.inputs = args.inputs or [str(SAMPLES_DIR)]
     args.ledger = str(ledger_copy)
+    # 让 demo 的产物落到 out_dir（默认 output/demo），与 README 一致
+    args.out_dir = str(out_dir)
     args.entity = args.entity or "NEPTUNE SHIPPING LIMITED"
     print(f"演示：输入 {args.inputs}")
     print(f"      台账 {ledger_copy}")
