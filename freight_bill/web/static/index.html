@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>航运账单助手 · 本地演示</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body data-theme="night">
+  <header class="topbar">
+    <div class="brand">
+      <span class="mark">FB</span>
+      <div>
+        <h1>FREIGHT BILL <span>/ AGENT</span></h1>
+        <p>多格式票据 → 六字段账单 · 本地演示</p>
+      </div>
+    </div>
+    <div class="topmeta">
+      <span class="runid" id="runid">尚未运行</span>
+      <div class="seg" id="engineSwitch">
+        <button data-engine="offline" class="on">离线确定性</button>
+        <button data-engine="llm">调 API 真跑</button>
+      </div>
+      <button class="icon-btn" id="themeToggle" title="切换明暗主题" aria-label="切换主题">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3v2M12 19v2M5 12H3M21 12h-2M6 6l1.5 1.5M16.5 16.5L18 18M18 6l-1.5 1.5M7.5 16.5L6 18"/><circle cx="12" cy="12" r="4"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="rail">
+      <h2 class="rail-title">MANIFEST <em>选择一票</em></h2>
+      <div class="tickets" id="sampleList"></div>
+
+      <div class="drop" id="drop">
+        <input type="file" id="fileInput" multiple hidden
+               accept=".pdf,.png,.jpg,.jpeg,.xlsx,.xls,.docx,.eml" />
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 16V4M12 4l-4 4M12 4l4 4"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+        <p>投一张单据</p>
+        <small>拖入或点击选择 · PDF / 图片 / Excel / Word / EML</small>
+        <div class="filelist" id="fileList"></div>
+        <button class="btn ghost" id="runUpload" style="margin-top:10px;display:none;">开始解析这批文件</button>
+      </div>
+
+      <p class="hint">点击样例即单跑这一票；一次只跑一票。<br/>台账只读，本页不写回底册。</p>
+    </aside>
+
+    <section class="stage">
+      <div class="stagebar">
+        <div class="stagenodes" id="stageNodes"></div>
+        <div class="ticker" id="ticker">等待选择样例…</div>
+      </div>
+
+      <div id="empty" class="empty">
+        <div>
+          <svg class="empty-art" viewBox="0 0 240 150" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+            <path d="M8 108 C 40 92, 70 118, 104 104 S 168 86, 232 100" opacity=".5"/>
+            <path d="M8 122 C 46 108, 74 130, 110 118 S 172 102, 232 114" opacity=".32"/>
+            <path d="M8 136 C 50 124, 82 142, 116 132 S 176 118, 232 128" opacity=".2"/>
+            <g stroke="currentColor" opacity=".6"><path d="M70 84h84l-8 18H78z"/><path d="M86 84V70h52v14"/><path d="M104 70V58h16v12"/></g>
+            <circle cx="196" cy="40" r="12" opacity=".55"/>
+            <path d="M188 40h16M196 32v16" opacity=".55"/>
+          </svg>
+          <p>从左边挑一票，或投一张单据。</p>
+        </div>
+      </div>
+
+      <div id="runPanel" class="runpanel hidden">
+        <div class="progress"><div class="bar" id="bar"></div></div>
+        <div class="runmeta"><span id="runStage">准备中…</span><span id="runTimes"></span></div>
+      </div>
+
+      <div id="results" class="results hidden">
+        <div class="results-head">
+          <h2>总账 <span id="sumLine"></span></h2>
+          <div class="actions">
+            <a class="btn" id="exportJson" download>导出 JSON</a>
+            <a class="btn ghost" id="exportMd" download>报告 .md</a>
+          </div>
+        </div>
+        <div class="summary-chips" id="summaryChips"></div>
+        <div class="master-detail">
+          <div class="ledger"><table class="ledger-table"><thead><tr>
+            <th>#</th><th>单据号</th><th>费用</th><th class="amt">金额</th><th>币种</th><th>操作</th><th>置信度</th>
+          </tr></thead><tbody id="ledgerBody"></tbody></table></div>
+          <div class="sheet" id="sheet"></div>
+        </div>
+        <div id="failures" class="failures hidden"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

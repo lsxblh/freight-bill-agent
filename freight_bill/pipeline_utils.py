@@ -44,6 +44,9 @@ class RecordAssessment:
     confidence: float = 0.0
     issues: list[Issue] = field(default_factory=list)
     duplicate_of: str | None = None
+    #: 尾巴四项确定性复查的结构化结果（每项 {key,name,passed,detail}）。
+    #: 由 graph.crosscheck 在落账前写入，供界面直接展示；默认空表示未执行。
+    checks: list[dict[str, Any]] = field(default_factory=list)
 
 
 _COMPARABLE_TEXT_FIELDS: tuple[tuple[str, str], ...] = (

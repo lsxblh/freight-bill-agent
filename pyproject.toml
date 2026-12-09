@@ -27,6 +27,11 @@ dependencies = [
 [project.optional-dependencies]
 dev = ["pytest>=8.0"]
 xls = ["xlrd>=2.0"]
+web = [
+    "fastapi>=0.110",
+    "uvicorn>=0.27",
+    "python-multipart>=0.0.9",
+]
 
 [project.scripts]
 shipping-billing = "freight_bill.cli:main"

@@ -214,6 +214,20 @@ def cmd_eval(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_web(args: argparse.Namespace) -> int:
+    """启动本地 Web 演示界面（FastAPI + 静态单页）。"""
+    try:
+        import uvicorn
+    except ImportError:
+        print("未安装 Web 依赖：请先运行 pip install -e '.[web]'", file=sys.stderr)
+        return 2
+    from .web.app import app
+
+    print(f"本地演示服务：http://{args.host}:{args.port}")
+    uvicorn.run(app, host=args.host, port=args.port)
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="freight_bill",
@@ -233,6 +247,11 @@ def build_parser() -> argparse.ArgumentParser:
     _add_common(eval_parser)
     eval_parser.set_defaults(func=cmd_eval)
 
+    web_parser = sub.add_parser("web", help="启动本地 Web 演示界面")
+    web_parser.add_argument("--host", default="127.0.0.1", help="监听地址（默认仅本机）")
+    web_parser.add_argument("--port", type=int, default=8000, help="端口（默认 8000）")
+    web_parser.set_defaults(func=cmd_web)
+
     return parser
 
 
@@ -240,7 +259,7 @@ def main(argv: list[str] | None = None) -> int:
     try:  # Windows 控制台编码兜底
         sys.stdout.reconfigure(encoding="utf-8")  # type: ignore[attr-defined]
         sys.stderr.reconfigure(encoding="utf-8")  # type: ignore[attr-defined]
-    except Exception:  # pragma: no cover
+    except Exception:  # noqa: BLE001, S110 - 控制台编码兜底，失败不影响主流程
         pass
 
     parser = build_parser()

@@ -65,7 +65,9 @@ def crosscheck_assessment(
         PENDING_REVIEW 的提案（operation 改写、理由入审计、清空 updates），
         尾巴据此不落账。
     """
-    reasons = _rejection_reasons(owner, assessment, doc, charge)
+    checks, reasons = _evaluate_checks(owner, assessment, doc, charge)
+    # 无论通过与否都把四项结果挂到提案上，供界面/报告直接展示。
+    assessment.checks = checks
     if not reasons:
         return assessment
     logger.info(
@@ -77,39 +79,71 @@ def crosscheck_assessment(
     return _downgrade_to_pending(assessment, reasons)
 
 
-def _rejection_reasons(
+def _evaluate_checks(
     owner: BillingAgent,
     assessment: RecordAssessment,
     doc: ExtractedDocument,
     charge: ChargeLine,
-) -> list[str]:
-    """逐项确定性复查，返回"对不上/不可信"的理由列表（空 = 全部通过）。"""
+) -> tuple[list[dict], list[str]]:
+    """逐项确定性复查，返回 (四项结构化结果, "对不上/不可信"理由列表)。
+
+    四项结果每项为 ``{key, name, passed, detail}``；理由列表为空表示全部通过。
+    判定逻辑与阈值与旧实现完全一致，只是额外暴露结构化结果供界面展示。
+    """
     settings = owner.settings
+    checks: list[dict] = []
     reasons: list[str] = []
 
     # 1) 金额重算：复用 validators（单价×数量、明细加总、金额/币种有效性）。
     issues = validate_charge(charge, doc)
     issues.extend(validate_document(doc, tolerance_ratio=settings.total_tolerance_ratio))
-    for issue in issues:
-        if issue.code in _MONEY_ISSUE_CODES:
-            reasons.append(f"金额复查：{issue.message}")
+    money_hits = [issue for issue in issues if issue.code in _MONEY_ISSUE_CODES]
+    checks.append(
+        {
+            "key": "amount",
+            "name": "金额复查",
+            "passed": not money_hits,
+            "detail": (
+                "单价×数量、明细合计与币种均有效"
+                if not money_hits
+                else "；".join(issue.message for issue in money_hits)
+            ),
+        }
+    )
+    reasons.extend(f"金额复查：{issue.message}" for issue in money_hits)
 
     # 2) 认亲复查：复用四级匹配（与认亲工具同源），对活台账重新认亲，
     #    与提案的匹配结论比对。synthesize 与 tail 之间台账未变，确定性
     #    路径必然一致；此项是防提案篡改匹配结论的兜底。
     recheck = match_charge(charge, doc, owner.ledger, settings)
     claimed_line = assessment.bill_line
+    match_reasons: list[str] = []
     if recheck.matched != (claimed_line is not None):
-        reasons.append("认亲复查：与提案的匹配结论不一致")
+        match_reasons.append("认亲复查：与提案的匹配结论不一致")
     elif (
         recheck.matched
         and claimed_line is not None
         and recheck.line is not None
         and recheck.line.bill_id != claimed_line.bill_id
     ):
-        reasons.append(
+        match_reasons.append(
             f"认亲复查：台账行不一致（提案 {claimed_line.bill_id} / 复查 {recheck.line.bill_id}）"
         )
+    if match_reasons:
+        match_detail = "；".join(match_reasons)
+    elif recheck.matched and recheck.line is not None:
+        match_detail = f"与提案一致，匹配台账行 {recheck.line.bill_id}"
+    else:
+        match_detail = "与提案一致，未匹配到台账（按新增处理）"
+    checks.append(
+        {
+            "key": "match",
+            "name": "认亲复查",
+            "passed": not match_reasons,
+            "detail": match_detail,
+        }
+    )
+    reasons.extend(match_reasons)
 
     # 3) 方向复查：复用四要素死规则 decide_posting 重新判方向。仅在
     #    "规则给出确定方向且与提案确定方向矛盾"时拦下；规则自身拿不准
@@ -122,22 +156,54 @@ def _rejection_reasons(
         amount_sign=charge.amount_sign,
     )
     claimed_posting = assessment.record.financial_attributes.posting_type
+    posting_reasons: list[str] = []
     if (
         repost.posting_type is not None
         and not repost.requires_review
         and claimed_posting is not None
         and repost.posting_type != claimed_posting
     ):
-        reasons.append(
+        posting_reasons.append(
             f"方向复查：四要素规则判 {repost.posting_type}，提案为 {claimed_posting}"
         )
+    if posting_reasons:
+        posting_detail = "；".join(posting_reasons)
+    elif repost.posting_type is None or repost.requires_review:
+        posting_detail = "四要素规则未给出确定方向，不构成矛盾"
+    else:
+        posting_detail = f"四要素规则判 {repost.posting_type}，与提案一致"
+    checks.append(
+        {
+            "key": "posting",
+            "name": "方向复查",
+            "passed": not posting_reasons,
+            "detail": posting_detail,
+        }
+    )
+    reasons.extend(posting_reasons)
 
     # 4) agent 自标低置信：确定性路径为 None 不触发。
     agent_confidence = assessment.record.audit_trail.agent_confidence
-    if agent_confidence is not None and agent_confidence < _AGENT_LOW_CONFIDENCE:
-        reasons.append(f"综合 agent 自标置信度 {agent_confidence:.2f} 过低，不可信")
+    if agent_confidence is None:
+        agent_passed = True
+        agent_detail = "确定性路径，无 agent 自评"
+    else:
+        agent_passed = agent_confidence >= _AGENT_LOW_CONFIDENCE
+        agent_detail = f"agent 自标置信度 {agent_confidence:.2f}" + (
+            "" if agent_passed else " 过低，不可信"
+        )
+        if not agent_passed:
+            reasons.append(f"综合 agent 自标置信度 {agent_confidence:.2f} 过低，不可信")
+    checks.append(
+        {
+            "key": "agent_confidence",
+            "name": "agent 置信度",
+            "passed": agent_passed,
+            "detail": agent_detail,
+        }
+    )
 
-    return reasons
+    return checks, reasons
 
 
 def _downgrade_to_pending(

@@ -18,3 +18,6 @@
 - **AR / AP**：应收（Accounts Receivable）/ 应付（Accounts Payable）。须结合签发方、接收方、记账主体、收费方向四要素，不能只看单据类型。
 - **PENDING_REVIEW**：operation 四值之一。不可信 / 拿不准时转人工复核，不自动入账。
 - **audit_trail**：顶层六字段之外的附加字段，记录理由、证据、来源、置信度、字段变化，供人工复核与审计。
+- **原始台账**：`data/ledger/existing_bills.json`，作为输入的参考底册。全程只读，任何 Web 演示都不改写它，保证可复现。
+- **运行台账副本**：每次运行开始时复制出的 `output/web/<run_id>/ledger_input.json`。本次运行的认亲、落账、人工复核都只作用于这份副本。
+- **人工复核决定**：人对一条 `PENDING_REVIEW` 记录的处置（通过或驳回 + 理由 + 时间），写进该记录的 `audit_trail.human_review` 与本次运行的 `reviews.json`；不写回底册。
