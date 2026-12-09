@@ -49,6 +49,20 @@ operation_accuracy 1.0   posting_accuracy 1.0
 field_accuracy {'operation':1.0,'posting_type':1.0,'reference_no':1.0,'currency':1.0,'document_date':1.0}
 ```
 
+### 想用浏览器点着演示
+
+```bash
+# 可选依赖（只在用 Web 时需要）
+pip install -e ".[web]"
+
+# 起本地演示台（默认 127.0.0.1:8000，只监听本机）
+python -m freight_bill web --port 8000
+```
+
+打开 `http://127.0.0.1:8000`：左边选四个样例或上传文件，`离线` 用纯规则秒出、`真跑` 调综合 agent；右边看六字段、审计链和尾巴四项复查，转人工的记录可现场批复并导出 `results.json` / `report.md`。
+
+**Web 演示台不改原始台账**：每次运行复制一份台账副本作底册，人工复核只写 `reviews.json`，原始 `existing_bills.json` 始终只读。
+
 ---
 
 ## 2. 它到底做了什么
@@ -104,14 +118,19 @@ freight_bill/
 ├── finance/posting.py    # ④ AR/AP 判定（主体视角 + 角色 + 方向反转）
 ├── matching/             # ⑤ 4 级匹配规则 + 台账增量写回
 ├── validation/           # ⑥ 校验（金额/币种/合计/OCR 混淆/重复）+ 置信度模型
-└── harness/              # ⑦ 工程化：缓存、重试熔断、运行日志、报告、金标准评测
+├── harness/              # ⑦ 工程化：缓存、重试熔断、运行日志、报告、金标准评测
+└── web/                  # 浏览器演示台（FastAPI + 零构建单页，台账只读）
+    ├── app.py            #    路由：提交/轮询/结果/复核/导出
+    ├── service.py        #    样例运行、台账副本、复核与导出
+    ├── jobs.py           #    单任务串行队列
+    └── static/           #    index.html / style.css / app.js / 本地字体
 data/
 ├── samples/              # 题目提供的 4 个样例（EML / 2×PDF / PNG）
 ├── ledger/existing_bills.json   # 已有账单台账（6 行，覆盖 4 类匹配场景）
 ├── ocr_cache/            # OCR 结果回放（内容哈希命名）
 └── expectations/golden.json     # 金标准用例
 docs/                     # 设计文档
-tests/                    # 137 个离线测试（含端到端回归）+ 1 个真模型 e2e（显式 -m e2e）
+tests/                    # 144 个离线测试（截至 2026-12-09，含端到端回归）+ 1 个真模型 e2e（显式 -m e2e）
 scripts/ocr_smoke_test.py # 真实 OCR API 连通性自测
 ```
 
@@ -274,7 +293,10 @@ python -m pytest tests/test_e2e_real_agent.py -m e2e
 # 把更新写回台账
 python -m freight_bill run --inputs data/samples --write-ledger
 
-# 测试（默认离线套件：137 个，不含真模型 e2e）
+# 浏览器演示台（只读台账；可选依赖 pip install -e ".[web]"）
+python -m freight_bill web --port 8000
+
+# 测试（默认离线套件：144 个，截至 2026-12-09，不含真模型 e2e）
 python -m pytest tests -q
 ```
 
@@ -321,6 +343,7 @@ python -m pytest tests -q
   无 key 明确报错、不静默降级）；`eval` 回归闸门钉住离线确定性，无 key 可复现；
   `AGENT_REQUIRED_KEY=false` 显式回退确定性链。第 2 段 LLM 草稿仍可选，读失败留空不阻断。
 * **台账是示例文件**，真实接入需对接财务系统（接口层已抽象为 `matching/ledger.py`）。
+* **LLM 抽取开启时接收方可能被误读**：`PDF 示例账单2.pdf` 的页脚户名会被当成接收方，使该单从 `NO_CHANGE` 变成更新（离线纯规则不受影响），详见 [`docs/QUALITY_EVIDENCE.md`](docs/QUALITY_EVIDENCE.md)。
 
 ---
 
@@ -328,6 +351,7 @@ python -m pytest tests -q
 
 * [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) —— v2 四段式架构与数据流、关键决策与取舍
 * [`docs/adr/0001-v2-comprehensive-agent-deterministic-tail.md`](docs/adr/0001-v2-comprehensive-agent-deterministic-tail.md) —— 架构决策记录（综合 agent + 死规则尾巴）
+* [`docs/adr/0002-web-adapter-ledger-readonly.md`](docs/adr/0002-web-adapter-ledger-readonly.md) —— Web 适配层与台账只读
 * [`GLOSSARY.md`](GLOSSARY.md) —— 领域词汇（草稿/综合 agent/提案/死规则尾巴/认亲…）
 * [`docs/HARNESS.md`](docs/HARNESS.md) —— Harness 工程化设计（验收第 8 条）
 * [`docs/DESIGN_THINKING.md`](docs/DESIGN_THINKING.md) —— 10 点思考（验收第 9 条）
