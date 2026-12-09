@@ -12,6 +12,7 @@ pytest-cache-files-*/
 venv/
 .env
 .work/
+.archify/
 output/
 data/llm_cache/
 .DS_Store

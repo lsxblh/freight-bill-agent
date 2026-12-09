@@ -1,0 +1,1513 @@
+{
+  "meta": {
+    "file": "PDF 示例账单2.pdf",
+    "file_path": "D:\\Deepseek_Workhome\\航运agent\\data\\samples\\PDF 示例账单2.pdf",
+    "entity": "NEPTUNE SHIPPING LIMITED",
+    "extractor_route": "rules（LLM 抽取关闭，与 golden 一致）",
+    "agent_route": "ChatAgentLlm(ReAct) · qwen3.8-flash",
+    "llm_base_url": "https://tokenrhythm.studio/v1",
+    "duration_s": 41.92,
+    "entry_status": "ok",
+    "entry_documents": 1,
+    "entry_records": 3,
+    "entry_operations": {
+      "UPDATE": 1,
+      "CREATE": 1,
+      "NO_CHANGE": 1
+    },
+    "expected_operations": {
+      "UPDATE": 1,
+      "CREATE": 1,
+      "NO_CHANGE": 1
+    }
+  },
+  "raw_document": {
+    "doc_id": "70dcc3e7d07a",
+    "path": "D:\\Deepseek_Workhome\\航运agent\\data\\samples\\PDF 示例账单2.pdf",
+    "filename": "PDF 示例账单2.pdf",
+    "kind": "pdf",
+    "sha256": "70dcc3e7d07a0012fc642af256371f25438eed2c7bbe25442b7ffbd193fd34ba",
+    "size": 77705,
+    "text": "湃乐多(上海)航运科技有限公司\nPilot Aiship Tech co., Ltd. DEBIT NOTE\n\nD/C No. : DC-108478\n\nD/C DATE 10-24-2026\n\nDUE DATE 10-24-2026\nTERMS COD\n\nTOTAL AMOUNT 1,410.40 CURRENCY USD\n\nOUR FILE NO. : OI-26090566 POR / ETD : QINGDAO LIUTING INTERNATIONAL APT (CHINA) /\nAGENT FILE NO. : CGTSE260801188 POL / ETD : QINGDAO LIUTING INTERNATIONAL APT (CHINA) / 08-30-2026\nMASTER B/L NO. : MAEU275752922 DEL / ETA : SAVANNAH, GA (UNITED STATES) / 10-28-2026\nHOUSE B/L NO. : CGT260801188 POD / ETA : SAVANNAH, GA (UNITED STATES) / 10-28-2026\nVESSEL : MARGRETHE MAERSK 635W F.DEST. / ETA :\nSHIPPER : YIWU JINBAIREN IMPORT AND EXPORT CO., LTD NO. OF PKGS : 8 PACKAGE(S)\nCONSIGNEE : AEBO TCO IMPORT LLC KGS / LBS (G) : 15,800.000 KGS / 34,833.030 LBS\nCBM / CFT : 110.000 CBM / 3,884.620 CFT\nCNTR. COUNT : 40HC X 2\nCNTR. NO. : MRSU2571577, TCLU8619685\n\nDESCRIPTION UNIT RATE QTY P/C DEBIT(+) CREDIT(-)\nHANDLING CHARGE - 65.00 1.00 C 65.00\n4 ADD'L DETENTION FREE TIME CHARGE - 1,310.40 1.00 C 1,310.40\nHANDLING CHARGE - 35.00 1.00 C 35.00\n\nTOTAL 1410.40 0\nPAID AMOUNT 0.00\nGRAND TOTAL BALANCE DUE TONEPTUNE SHIPPING LIMITED (LAX) USD 1,410.40\n\nREMARK MEMO\nBENEFICIARY : NEPTUNE SHIPPING LIMITED\nBANK ACCOUNT : BANK OF AMERICA\nBOA ACCOUNT #: 01607-61186\nROUTING NUMBER ACH : 121000358\nROUTING NUMBER WIRE : 026009593\n\nNEPTUNE SHIPPING LIMITED (LAX) Powered by |",
+    "pages": [
+      "湃乐多(上海)航运科技有限公司\nPilot Aiship Tech co., Ltd. DEBIT NOTE\n\nD/C No. : DC-108478\n\nD/C DATE 10-24-2026\n\nDUE DATE 10-24-2026\nTERMS COD\n\nTOTAL AMOUNT 1,410.40 CURRENCY USD\n\nOUR FILE NO. : OI-26090566 POR / ETD : QINGDAO LIUTING INTERNATIONAL APT (CHINA) /\nAGENT FILE NO. : CGTSE260801188 POL / ETD : QINGDAO LIUTING INTERNATIONAL APT (CHINA) / 08-30-2026\nMASTER B/L NO. : MAEU275752922 DEL / ETA : SAVANNAH, GA (UNITED STATES) / 10-28-2026\nHOUSE B/L NO. : CGT260801188 POD / ETA : SAVANNAH, GA (UNITED STATES) / 10-28-2026\nVESSEL : MARGRETHE MAERSK 635W F.DEST. / ETA :\nSHIPPER : YIWU JINBAIREN IMPORT AND EXPORT CO., LTD NO. OF PKGS : 8 PACKAGE(S)\nCONSIGNEE : AEBO TCO IMPORT LLC KGS / LBS (G) : 15,800.000 KGS / 34,833.030 LBS\nCBM / CFT : 110.000 CBM / 3,884.620 CFT\nCNTR. COUNT : 40HC X 2\nCNTR. NO. : MRSU2571577, TCLU8619685\n\nDESCRIPTION UNIT RATE QTY P/C DEBIT(+) CREDIT(-)\nHANDLING CHARGE - 65.00 1.00 C 65.00\n4 ADD'L DETENTION FREE TIME CHARGE - 1,310.40 1.00 C 1,310.40\nHANDLING CHARGE - 35.00 1.00 C 35.00\n\nTOTAL 1410.40 0\nPAID AMOUNT 0.00\nGRAND TOTAL BALANCE DUE TONEPTUNE SHIPPING LIMITED (LAX) USD 1,410.40\n\nREMARK MEMO\nBENEFICIARY : NEPTUNE SHIPPING LIMITED\nBANK ACCOUNT : BANK OF AMERICA\nBOA ACCOUNT #: 01607-61186\nROUTING NUMBER ACH : 121000358\nROUTING NUMBER WIRE : 026009593\n\nNEPTUNE SHIPPING LIMITED (LAX) Powered by |"
+    ],
+    "tables": [],
+    "metadata": {
+      "page_count": 1,
+      "ocr_source": "pdf_text_layer",
+      "has_text_layer": true
+    },
+    "attachments": [],
+    "warnings": [],
+    "ocr_source": "pdf_text_layer",
+    "ocr_confidence": 1.0
+  },
+  "documents": [
+    {
+      "document_type": "Debit Note",
+      "reference_no": "DC-108478",
+      "document_date": "2026-10-24",
+      "issuer": "NEPTUNE SHIPPING LIMITED",
+      "recipient": null,
+      "currency": "USD",
+      "payment_term": "COD",
+      "subtotal": null,
+      "tax": null,
+      "total": 1410.4,
+      "charges": [
+        {
+          "raw_name": "HANDLING CHARGE",
+          "charge_item": "Handling Charge",
+          "standardized": true,
+          "amount": 65.0,
+          "currency": "USD",
+          "quantity": 1.0,
+          "unit_rate": 65.0,
+          "payment_term": "COD",
+          "amount_sign": 1,
+          "confidence": 0.99,
+          "source_line": "HANDLING CHARGE - 65.00 1.00 C 65.00",
+          "provenance": {
+            "source_file": "PDF 示例账单2.pdf",
+            "source_role": "primary",
+            "kind": "pdf",
+            "locator": "line 25 (section header line 24)",
+            "extractor": "rules",
+            "ocr_source": "pdf_text_layer",
+            "snippet": "HANDLING CHARGE - 65.00 1.00 C 65.00"
+          },
+          "warnings": []
+        },
+        {
+          "raw_name": "ADD'L DETENTION FREE TIME CHARGE",
+          "charge_item": "Detention Charge",
+          "standardized": true,
+          "amount": 1310.4,
+          "currency": "USD",
+          "quantity": 1.0,
+          "unit_rate": 1310.4,
+          "payment_term": "COD",
+          "amount_sign": 1,
+          "confidence": 0.99,
+          "source_line": "4 ADD'L DETENTION FREE TIME CHARGE - 1,310.40 1.00 C 1,310.40",
+          "provenance": {
+            "source_file": "PDF 示例账单2.pdf",
+            "source_role": "primary",
+            "kind": "pdf",
+            "locator": "line 26 (section header line 24)",
+            "extractor": "rules",
+            "ocr_source": "pdf_text_layer",
+            "snippet": "4 ADD'L DETENTION FREE TIME CHARGE - 1,310.40 1.00 C 1,310.40"
+          },
+          "warnings": []
+        },
+        {
+          "raw_name": "HANDLING CHARGE",
+          "charge_item": "Handling Charge",
+          "standardized": true,
+          "amount": 35.0,
+          "currency": "USD",
+          "quantity": 1.0,
+          "unit_rate": 35.0,
+          "payment_term": "COD",
+          "amount_sign": 1,
+          "confidence": 0.99,
+          "source_line": "HANDLING CHARGE - 35.00 1.00 C 35.00",
+          "provenance": {
+            "source_file": "PDF 示例账单2.pdf",
+            "source_role": "primary",
+            "kind": "pdf",
+            "locator": "line 27 (section header line 24)",
+            "extractor": "rules",
+            "ocr_source": "pdf_text_layer",
+            "snippet": "HANDLING CHARGE - 35.00 1.00 C 35.00"
+          },
+          "warnings": []
+        }
+      ],
+      "identifiers": {
+        "reference_no": null,
+        "mbl_no": "MAEU275752922",
+        "hbl_no": "CGT260801188",
+        "booking_no": null,
+        "bl_no": "MAEU275752922",
+        "invoice_no": null,
+        "ams_no": null,
+        "container_nos": [
+          "MRSU2571577",
+          "TCLU8619685"
+        ],
+        "vessel": "MARGRETHE MAERSK 635W F.DEST. / ETA",
+        "voyage": null,
+        "agent_file_no": "CGTSE260801188"
+      },
+      "raw_text": "湃乐多(上海)航运科技有限公司\nPilot Aiship Tech co., Ltd. DEBIT NOTE\n\nD/C No. : DC-108478\n\nD/C DATE 10-24-2026\n\nDUE DATE 10-24-2026\nTERMS COD\n\nTOTAL AMOUNT 1,410.40 CURRENCY USD\n\nOUR FILE NO. : OI-26090566 POR / ETD : QINGDAO LIUTING INTERNATIONAL APT (CHINA) /\nAGENT FILE NO. : CGTSE260801188 POL / ETD : QINGDAO LIUTING INTERNATIONAL APT (CHINA) / 08-30-2026\nMASTER B/L NO. : MAEU275752922 DEL / ETA : SAVANNAH, GA (UNITED STATES) / 10-28-2026\nHOUSE B/L NO. : CGT260801188 POD / ETA : SAVANNAH, GA (UNITED STATES) / 10-28-2026\nVESSEL : MARGRETHE MAERSK 635W F.DEST. / ETA :\nSHIPPER : YIWU JINBAIREN IMPORT AND EXPORT CO., LTD NO. OF PKGS : 8 PACKAGE(S)\nCONSIGNEE : AEBO TCO IMPORT LLC KGS / LBS (G) : 15,800.000 KGS / 34,833.030 LBS\nCBM / CFT : 110.000 CBM / 3,884.620 CFT\nCNTR. COUNT : 40HC X 2\nCNTR. NO. : MRSU2571577, TCLU8619685\n\nDESCRIPTION UNIT RATE QTY P/C DEBIT(+) CREDIT(-)\nHANDLING CHARGE - 65.00 1.00 C 65.00\n4 ADD'L DETENTION FREE TIME CHARGE - 1,310.40 1.00 C 1,310.40\nHANDLING CHARGE - 35.00 1.00 C 35.00\n\nTOTAL 1410.40 0\nPAID AMOUNT 0.00\nGRAND TOTAL BALANCE DUE TONEPTUNE SHIPPING LIMITED (LAX) USD 1,410.40\n\nREMARK MEMO\nBENEFICIARY : NEPTUNE SHIPPING LIMITED\nBANK ACCOUNT : BANK OF AMERICA\nBOA ACCOUNT #: 01607-61186\nROUTING NUMBER ACH : 121000358\nROUTING NUMBER WIRE : 026009593\n\nNEPTUNE SHIPPING LIMITED (LAX) Powered by |",
+      "confidence": {
+        "document_type": 0.65,
+        "parties": 0.88,
+        "charges": 0.99,
+        "reference_no": 0.9,
+        "document_date": 0.9,
+        "currency": 0.9
+      },
+      "warnings": [
+        "单据类型判定: 正文包含 DEBIT NOTE",
+        "签发方由关键字规则识别: NEPTUNE SHIPPING LIMITED",
+        "付款方式取自 TERMS 字段: COD"
+      ],
+      "method": "rules",
+      "attachment_context": {}
+    }
+  ],
+  "charges": [
+    {
+      "raw_name": "HANDLING CHARGE",
+      "charge_item": "Handling Charge",
+      "standardized": true,
+      "amount": 65.0,
+      "currency": "USD",
+      "quantity": 1.0,
+      "unit_rate": 65.0,
+      "payment_term": "COD",
+      "amount_sign": 1,
+      "confidence": 0.99,
+      "source_line": "HANDLING CHARGE - 65.00 1.00 C 65.00",
+      "provenance": {
+        "source_file": "PDF 示例账单2.pdf",
+        "source_role": "primary",
+        "kind": "pdf",
+        "locator": "line 25 (section header line 24)",
+        "extractor": "rules",
+        "ocr_source": "pdf_text_layer",
+        "snippet": "HANDLING CHARGE - 65.00 1.00 C 65.00"
+      },
+      "warnings": []
+    },
+    {
+      "raw_name": "ADD'L DETENTION FREE TIME CHARGE",
+      "charge_item": "Detention Charge",
+      "standardized": true,
+      "amount": 1310.4,
+      "currency": "USD",
+      "quantity": 1.0,
+      "unit_rate": 1310.4,
+      "payment_term": "COD",
+      "amount_sign": 1,
+      "confidence": 0.99,
+      "source_line": "4 ADD'L DETENTION FREE TIME CHARGE - 1,310.40 1.00 C 1,310.40",
+      "provenance": {
+        "source_file": "PDF 示例账单2.pdf",
+        "source_role": "primary",
+        "kind": "pdf",
+        "locator": "line 26 (section header line 24)",
+        "extractor": "rules",
+        "ocr_source": "pdf_text_layer",
+        "snippet": "4 ADD'L DETENTION FREE TIME CHARGE - 1,310.40 1.00 C 1,310.40"
+      },
+      "warnings": []
+    },
+    {
+      "raw_name": "HANDLING CHARGE",
+      "charge_item": "Handling Charge",
+      "standardized": true,
+      "amount": 35.0,
+      "currency": "USD",
+      "quantity": 1.0,
+      "unit_rate": 35.0,
+      "payment_term": "COD",
+      "amount_sign": 1,
+      "confidence": 0.99,
+      "source_line": "HANDLING CHARGE - 35.00 1.00 C 35.00",
+      "provenance": {
+        "source_file": "PDF 示例账单2.pdf",
+        "source_role": "primary",
+        "kind": "pdf",
+        "locator": "line 27 (section header line 24)",
+        "extractor": "rules",
+        "ocr_source": "pdf_text_layer",
+        "snippet": "HANDLING CHARGE - 35.00 1.00 C 35.00"
+      },
+      "warnings": []
+    }
+  ],
+  "agent_segments": [
+    {
+      "raw_name": "HANDLING CHARGE",
+      "charge_item": "Handling Charge",
+      "amount": 65.0,
+      "llm": [
+        {
+          "prompt_len": 5031,
+          "prompt_tail": "：\n事实：认亲命中，台账金额/币种/双方均与单据一致，仅台账编号为空、单据有编号；Arrival Notice，签发方=记账主体。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"On Carriage Charge\",\"reasons\":[\"仅补全台账空编号，补全不构成改写，尾巴将判 NO_CHANGE\"],\"confidence\":0.9}}\n例4（CREATE，台账无此费用）：\n事实：match_charge 四级均未命中（matched=false）；Debit Note，签发方=记账主体。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Detention Charge\",\"reasons\":[\"台账无此费用，尾巴将判 CREATE\",\"签发方即记账主体，我方签发借记单收费，死规则落 AR\"],\"confidence\":0.9}}\n例5（Debit Note 方向，接收方缺失仍可判）：\n事实：Debit Note，签发方=NEPTUNE SHIPPING LIMITED（=记账主体），接收方缺失。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Handling Charge\",\"reasons\":[\"签发方即记账主体，我方签发借记单收费；接收方缺失不影响角色判断，死规则落 AR\"],\"confidence\":0.88}}\n例6（Credit Note 方向，反转是死规则的事）：\n事实：Credit Note，签发方=记账主体 NEPTUNE SHIPPING LIMITED，接收方=CIMC WETRANS INTL LOG CO LTD。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Handling Charge\",\"reasons\":[\"我方签发贷记单退款/冲销，角色仍是 issuer；方向 AR→AP 的反转由死规则完成，我只报角色\"],\"confidence\":0.9}}\n例7（红字行，反转仍是死规则的事）：\n事实：Debit Note，签发方=记账主体，本行红字标记 amount_sign=-1（红字/贷记行）。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Handling Charge\",\"reasons\":[\"签发方即记账主体，role=issuer；红字行的方向反转由死规则完成\"],\"confidence\":0.88}}\n例8（双方都是别的公司 → null）：\n事实：Invoice，签发方=ZIM AMERICAN INTEGRATED SHIPPING SERVICES CO., LLC，接收方=ALL AMERICA FORWARDING, INC.，记账主体=NEPTUNE SHIPPING LIMITED。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":null,\"charge_item\":\"Wharfage\",\"reasons\":[\"签发方与接收方均非记账主体或其别名，判不出我方角色，按规范不凭单据类型猜 AR/AP，转人工（PENDING_REVIEW）\"],\"confidence\":0.3}}\n例9（双方是邮箱/人名 → null）：\n事实：Pre-Alert 邮件，签发方=luka@pltplt.com，接收方=li，记账主体=NEPTUNE SHIPPING LIMITED。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":null,\"charge_item\":\"Handling Charge\",\"reasons\":[\"双方为邮箱地址/人名，无法与记账主体做公司名比对，角色判不出，转人工（PENDING_REVIEW）\"],\"confidence\":0.3}}\n\n===== 准则 =====\n- 认亲以 match_charge 工具事实为准，你只推理疑难 case，不臆造台账行。建议流程：先 match_charge 拿认亲事实；角色疑难时 read_raw 回原文核对双方；再 finish。\n- 费用名字典权威；未收录保留原名并降低置信度，不臆造标准名。\n- 每个判断都要带理由与置信度；理由里写清四要素推理过程与认亲事实。\n- 判不出我方角色就把 role 置 null（尾巴会转人工），绝不猜。\n\n===== 记账主体 =====\nNEPTUNE SHIPPING LIMITED\n\n===== 当前费用行 =====\n原始名: HANDLING CHARGE\n草稿标准名: Handling Charge（字典收录=True）\n金额: 65.0 USD  数量: 1.0  单价: 65.0  红字标记: 1\n抽取来源: rules\n\n===== 融合草稿（规则+LLM，warnings 标注 LLM 补充与两稿冲突）=====\n单据类型: Debit Note  编号: DC-108478  日期: 2026-10-24\n签发方: NEPTUNE SHIPPING LIMITED  接收方: None\n总额: 1410.4  草稿方式: rules\n草稿备注/冲突: 单据类型判定: 正文包含 DEBIT NOTE; 签发方由关键字规则识别: NEPTUNE SHIPPING LIMITED; 付款方式取自 TERMS 字段: COD\n\n===== 确定性校验问题 =====\n无\n本次重复登记: 无\n\n===== 历史动作与观察 =====\n（无）\n\n请输出下一个 JSON 动作。",
+          "response": "{\"action\": \"match_charge\", \"args\": {}}"
+        },
+        {
+          "prompt_len": 5733,
+          "prompt_tail": "Credit Note 方向，反转是死规则的事）：\n事实：Credit Note，签发方=记账主体 NEPTUNE SHIPPING LIMITED，接收方=CIMC WETRANS INTL LOG CO LTD。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Handling Charge\",\"reasons\":[\"我方签发贷记单退款/冲销，角色仍是 issuer；方向 AR→AP 的反转由死规则完成，我只报角色\"],\"confidence\":0.9}}\n例7（红字行，反转仍是死规则的事）：\n事实：Debit Note，签发方=记账主体，本行红字标记 amount_sign=-1（红字/贷记行）。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Handling Charge\",\"reasons\":[\"签发方即记账主体，role=issuer；红字行的方向反转由死规则完成\"],\"confidence\":0.88}}\n例8（双方都是别的公司 → null）：\n事实：Invoice，签发方=ZIM AMERICAN INTEGRATED SHIPPING SERVICES CO., LLC，接收方=ALL AMERICA FORWARDING, INC.，记账主体=NEPTUNE SHIPPING LIMITED。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":null,\"charge_item\":\"Wharfage\",\"reasons\":[\"签发方与接收方均非记账主体或其别名，判不出我方角色，按规范不凭单据类型猜 AR/AP，转人工（PENDING_REVIEW）\"],\"confidence\":0.3}}\n例9（双方是邮箱/人名 → null）：\n事实：Pre-Alert 邮件，签发方=luka@pltplt.com，接收方=li，记账主体=NEPTUNE SHIPPING LIMITED。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":null,\"charge_item\":\"Handling Charge\",\"reasons\":[\"双方为邮箱地址/人名，无法与记账主体做公司名比对，角色判不出，转人工（PENDING_REVIEW）\"],\"confidence\":0.3}}\n\n===== 准则 =====\n- 认亲以 match_charge 工具事实为准，你只推理疑难 case，不臆造台账行。建议流程：先 match_charge 拿认亲事实；角色疑难时 read_raw 回原文核对双方；再 finish。\n- 费用名字典权威；未收录保留原名并降低置信度，不臆造标准名。\n- 每个判断都要带理由与置信度；理由里写清四要素推理过程与认亲事实。\n- 判不出我方角色就把 role 置 null（尾巴会转人工），绝不猜。\n\n===== 记账主体 =====\nNEPTUNE SHIPPING LIMITED\n\n===== 当前费用行 =====\n原始名: HANDLING CHARGE\n草稿标准名: Handling Charge（字典收录=True）\n金额: 65.0 USD  数量: 1.0  单价: 65.0  红字标记: 1\n抽取来源: rules\n\n===== 融合草稿（规则+LLM，warnings 标注 LLM 补充与两稿冲突）=====\n单据类型: Debit Note  编号: DC-108478  日期: 2026-10-24\n签发方: NEPTUNE SHIPPING LIMITED  接收方: None\n总额: 1410.4  草稿方式: rules\n草稿备注/冲突: 单据类型判定: 正文包含 DEBIT NOTE; 签发方由关键字规则识别: NEPTUNE SHIPPING LIMITED; 付款方式取自 TERMS 字段: COD\n\n===== 确定性校验问题 =====\n无\n本次重复登记: 无\n\n===== 历史动作与观察 =====\n第1回合动作: {\"action\": \"match_charge\", \"args\": {}}\n观察: {\"matched\": true, \"bill_id\": \"BILL-1001\", \"line_id\": \"BILL-1001-L1\", \"rule\": \"rule_1\", \"rule_label\": \"单据编号+费用名称\", \"score\": 0.9249999999999999, \"candidate_count\": 2, \"conflicts\": [], \"notes\": [\"按单据编号 DC-108478 + 费用名称 Handling Charge 匹配到台账 BILL-1001\", \"同编号同费用名共有 2 条历史明细，按金额最接近原则选中（差额 25.00）\", \"金额存在差异：台账 40.0 / 单据 65.0\"], \"matched_line\": {\"bill_id\": \"BILL-1001\", \"line_id\": \"BILL-1001-L1\", \"charge_item\": \"Handling Charge\", \"amount\": 40.0, \"currency\": \"USD\", \"reference_no\": \"DC-108478\", \"document_type\": \"Debit Note\", \"document_date\": \"2026-10-24\", \"issuer\": \"NEPTUNE SHIPPING LIMITED\", \"recipient\": \"CIMC WETRANS INTL LOG CO LTD\", \"posting_type\": \"AR\"}}\n\n请输出下一个 JSON 动作。",
+          "response": "{\"action\": \"finish\", \"proposal\": {\"role\": \"issuer\", \"charge_item\": \"Handling Charge\", \"reasons\": [\"签发方 NEPTUNE SHIPPING LIMITED 与记账主体一致，我方签发 Debit Note 收费，role=issuer；接收方缺失不影响角色判断\", \"认亲命中 BILL-1001，台账金额 40.0 USD，单据金额 65.0 USD，属实质改写，尾巴将判 UPDATE\", \"本行红字标记为 1，角色仍为 issuer，红字/贷记方向反转由死规则完成\", \"同编号同费用名存在 2 条历史明细，但 match_charge 已按金额最接近选中且无冲突，认亲事实可用\"], \"confidence\": 0.9}}"
+        }
+      ],
+      "tools": [
+        {
+          "name": "match_charge",
+          "args": {},
+          "result": {
+            "matched": true,
+            "bill_id": "BILL-1001",
+            "line_id": "BILL-1001-L1",
+            "rule": "rule_1",
+            "rule_label": "单据编号+费用名称",
+            "score": 0.9249999999999999,
+            "candidate_count": 2,
+            "conflicts": [],
+            "notes": [
+              "按单据编号 DC-108478 + 费用名称 Handling Charge 匹配到台账 BILL-1001",
+              "同编号同费用名共有 2 条历史明细，按金额最接近原则选中（差额 25.00）",
+              "金额存在差异：台账 40.0 / 单据 65.0"
+            ],
+            "matched_line": {
+              "bill_id": "BILL-1001",
+              "line_id": "BILL-1001-L1",
+              "charge_item": "Handling Charge",
+              "amount": 40.0,
+              "currency": "USD",
+              "reference_no": "DC-108478",
+              "document_type": "Debit Note",
+              "document_date": "2026-10-24",
+              "issuer": "NEPTUNE SHIPPING LIMITED",
+              "recipient": "CIMC WETRANS INTL LOG CO LTD",
+              "posting_type": "AR"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "raw_name": "ADD'L DETENTION FREE TIME CHARGE",
+      "charge_item": "Detention Charge",
+      "amount": 1310.4,
+      "llm": [
+        {
+          "prompt_len": 5053,
+          "prompt_tail": "单据一致，仅台账编号为空、单据有编号；Arrival Notice，签发方=记账主体。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"On Carriage Charge\",\"reasons\":[\"仅补全台账空编号，补全不构成改写，尾巴将判 NO_CHANGE\"],\"confidence\":0.9}}\n例4（CREATE，台账无此费用）：\n事实：match_charge 四级均未命中（matched=false）；Debit Note，签发方=记账主体。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Detention Charge\",\"reasons\":[\"台账无此费用，尾巴将判 CREATE\",\"签发方即记账主体，我方签发借记单收费，死规则落 AR\"],\"confidence\":0.9}}\n例5（Debit Note 方向，接收方缺失仍可判）：\n事实：Debit Note，签发方=NEPTUNE SHIPPING LIMITED（=记账主体），接收方缺失。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Handling Charge\",\"reasons\":[\"签发方即记账主体，我方签发借记单收费；接收方缺失不影响角色判断，死规则落 AR\"],\"confidence\":0.88}}\n例6（Credit Note 方向，反转是死规则的事）：\n事实：Credit Note，签发方=记账主体 NEPTUNE SHIPPING LIMITED，接收方=CIMC WETRANS INTL LOG CO LTD。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Handling Charge\",\"reasons\":[\"我方签发贷记单退款/冲销，角色仍是 issuer；方向 AR→AP 的反转由死规则完成，我只报角色\"],\"confidence\":0.9}}\n例7（红字行，反转仍是死规则的事）：\n事实：Debit Note，签发方=记账主体，本行红字标记 amount_sign=-1（红字/贷记行）。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Handling Charge\",\"reasons\":[\"签发方即记账主体，role=issuer；红字行的方向反转由死规则完成\"],\"confidence\":0.88}}\n例8（双方都是别的公司 → null）：\n事实：Invoice，签发方=ZIM AMERICAN INTEGRATED SHIPPING SERVICES CO., LLC，接收方=ALL AMERICA FORWARDING, INC.，记账主体=NEPTUNE SHIPPING LIMITED。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":null,\"charge_item\":\"Wharfage\",\"reasons\":[\"签发方与接收方均非记账主体或其别名，判不出我方角色，按规范不凭单据类型猜 AR/AP，转人工（PENDING_REVIEW）\"],\"confidence\":0.3}}\n例9（双方是邮箱/人名 → null）：\n事实：Pre-Alert 邮件，签发方=luka@pltplt.com，接收方=li，记账主体=NEPTUNE SHIPPING LIMITED。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":null,\"charge_item\":\"Handling Charge\",\"reasons\":[\"双方为邮箱地址/人名，无法与记账主体做公司名比对，角色判不出，转人工（PENDING_REVIEW）\"],\"confidence\":0.3}}\n\n===== 准则 =====\n- 认亲以 match_charge 工具事实为准，你只推理疑难 case，不臆造台账行。建议流程：先 match_charge 拿认亲事实；角色疑难时 read_raw 回原文核对双方；再 finish。\n- 费用名字典权威；未收录保留原名并降低置信度，不臆造标准名。\n- 每个判断都要带理由与置信度；理由里写清四要素推理过程与认亲事实。\n- 判不出我方角色就把 role 置 null（尾巴会转人工），绝不猜。\n\n===== 记账主体 =====\nNEPTUNE SHIPPING LIMITED\n\n===== 当前费用行 =====\n原始名: ADD'L DETENTION FREE TIME CHARGE\n草稿标准名: Detention Charge（字典收录=True）\n金额: 1310.4 USD  数量: 1.0  单价: 1310.4  红字标记: 1\n抽取来源: rules\n\n===== 融合草稿（规则+LLM，warnings 标注 LLM 补充与两稿冲突）=====\n单据类型: Debit Note  编号: DC-108478  日期: 2026-10-24\n签发方: NEPTUNE SHIPPING LIMITED  接收方: None\n总额: 1410.4  草稿方式: rules\n草稿备注/冲突: 单据类型判定: 正文包含 DEBIT NOTE; 签发方由关键字规则识别: NEPTUNE SHIPPING LIMITED; 付款方式取自 TERMS 字段: COD\n\n===== 确定性校验问题 =====\n无\n本次重复登记: 无\n\n===== 历史动作与观察 =====\n（无）\n\n请输出下一个 JSON 动作。",
+          "response": "{\"action\": \"match_charge\", \"args\": {}}"
+        },
+        {
+          "prompt_len": 5292,
+          "prompt_tail": "ched=false）；Debit Note，签发方=记账主体。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Detention Charge\",\"reasons\":[\"台账无此费用，尾巴将判 CREATE\",\"签发方即记账主体，我方签发借记单收费，死规则落 AR\"],\"confidence\":0.9}}\n例5（Debit Note 方向，接收方缺失仍可判）：\n事实：Debit Note，签发方=NEPTUNE SHIPPING LIMITED（=记账主体），接收方缺失。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Handling Charge\",\"reasons\":[\"签发方即记账主体，我方签发借记单收费；接收方缺失不影响角色判断，死规则落 AR\"],\"confidence\":0.88}}\n例6（Credit Note 方向，反转是死规则的事）：\n事实：Credit Note，签发方=记账主体 NEPTUNE SHIPPING LIMITED，接收方=CIMC WETRANS INTL LOG CO LTD。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Handling Charge\",\"reasons\":[\"我方签发贷记单退款/冲销，角色仍是 issuer；方向 AR→AP 的反转由死规则完成，我只报角色\"],\"confidence\":0.9}}\n例7（红字行，反转仍是死规则的事）：\n事实：Debit Note，签发方=记账主体，本行红字标记 amount_sign=-1（红字/贷记行）。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Handling Charge\",\"reasons\":[\"签发方即记账主体，role=issuer；红字行的方向反转由死规则完成\"],\"confidence\":0.88}}\n例8（双方都是别的公司 → null）：\n事实：Invoice，签发方=ZIM AMERICAN INTEGRATED SHIPPING SERVICES CO., LLC，接收方=ALL AMERICA FORWARDING, INC.，记账主体=NEPTUNE SHIPPING LIMITED。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":null,\"charge_item\":\"Wharfage\",\"reasons\":[\"签发方与接收方均非记账主体或其别名，判不出我方角色，按规范不凭单据类型猜 AR/AP，转人工（PENDING_REVIEW）\"],\"confidence\":0.3}}\n例9（双方是邮箱/人名 → null）：\n事实：Pre-Alert 邮件，签发方=luka@pltplt.com，接收方=li，记账主体=NEPTUNE SHIPPING LIMITED。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":null,\"charge_item\":\"Handling Charge\",\"reasons\":[\"双方为邮箱地址/人名，无法与记账主体做公司名比对，角色判不出，转人工（PENDING_REVIEW）\"],\"confidence\":0.3}}\n\n===== 准则 =====\n- 认亲以 match_charge 工具事实为准，你只推理疑难 case，不臆造台账行。建议流程：先 match_charge 拿认亲事实；角色疑难时 read_raw 回原文核对双方；再 finish。\n- 费用名字典权威；未收录保留原名并降低置信度，不臆造标准名。\n- 每个判断都要带理由与置信度；理由里写清四要素推理过程与认亲事实。\n- 判不出我方角色就把 role 置 null（尾巴会转人工），绝不猜。\n\n===== 记账主体 =====\nNEPTUNE SHIPPING LIMITED\n\n===== 当前费用行 =====\n原始名: ADD'L DETENTION FREE TIME CHARGE\n草稿标准名: Detention Charge（字典收录=True）\n金额: 1310.4 USD  数量: 1.0  单价: 1310.4  红字标记: 1\n抽取来源: rules\n\n===== 融合草稿（规则+LLM，warnings 标注 LLM 补充与两稿冲突）=====\n单据类型: Debit Note  编号: DC-108478  日期: 2026-10-24\n签发方: NEPTUNE SHIPPING LIMITED  接收方: None\n总额: 1410.4  草稿方式: rules\n草稿备注/冲突: 单据类型判定: 正文包含 DEBIT NOTE; 签发方由关键字规则识别: NEPTUNE SHIPPING LIMITED; 付款方式取自 TERMS 字段: COD\n\n===== 确定性校验问题 =====\n无\n本次重复登记: 无\n\n===== 历史动作与观察 =====\n第1回合动作: {\"action\": \"match_charge\", \"args\": {}}\n观察: {\"matched\": false, \"bill_id\": null, \"line_id\": null, \"rule\": null, \"rule_label\": \"\", \"score\": 0.0, \"candidate_count\": 0, \"conflicts\": [], \"notes\": [\"四个匹配规则均未命中，判定为新账单\"], \"matched_line\": null}\n\n请输出下一个 JSON 动作。",
+          "response": "{\"action\": \"finish\", \"proposal\": {\"role\": \"issuer\", \"charge_item\": \"Detention Charge\", \"reasons\": [\"match_charge 四级均未命中，台账无此费用，尾巴将判 CREATE\", \"单据类型为 Debit Note，签发方 NEPTUNE SHIPPING LIMITED 与记账主体一致，我方对外签发收费，role=issuer\", \"接收方缺失不影响角色判断；红字标记的方向反转由死规则完成，我只报角色\", \"费用名 ADD'L DETENTION FREE TIME CHARGE 字典收录为 Detention Charge，标准名可确定\"], \"confidence\": 0.88}}"
+        }
+      ],
+      "tools": [
+        {
+          "name": "match_charge",
+          "args": {},
+          "result": {
+            "matched": false,
+            "bill_id": null,
+            "line_id": null,
+            "rule": null,
+            "rule_label": "",
+            "score": 0.0,
+            "candidate_count": 0,
+            "conflicts": [],
+            "notes": [
+              "四个匹配规则均未命中，判定为新账单"
+            ],
+            "matched_line": null
+          }
+        }
+      ]
+    },
+    {
+      "raw_name": "HANDLING CHARGE",
+      "charge_item": "Handling Charge",
+      "amount": 35.0,
+      "llm": [
+        {
+          "prompt_len": 5031,
+          "prompt_tail": "：\n事实：认亲命中，台账金额/币种/双方均与单据一致，仅台账编号为空、单据有编号；Arrival Notice，签发方=记账主体。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"On Carriage Charge\",\"reasons\":[\"仅补全台账空编号，补全不构成改写，尾巴将判 NO_CHANGE\"],\"confidence\":0.9}}\n例4（CREATE，台账无此费用）：\n事实：match_charge 四级均未命中（matched=false）；Debit Note，签发方=记账主体。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Detention Charge\",\"reasons\":[\"台账无此费用，尾巴将判 CREATE\",\"签发方即记账主体，我方签发借记单收费，死规则落 AR\"],\"confidence\":0.9}}\n例5（Debit Note 方向，接收方缺失仍可判）：\n事实：Debit Note，签发方=NEPTUNE SHIPPING LIMITED（=记账主体），接收方缺失。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Handling Charge\",\"reasons\":[\"签发方即记账主体，我方签发借记单收费；接收方缺失不影响角色判断，死规则落 AR\"],\"confidence\":0.88}}\n例6（Credit Note 方向，反转是死规则的事）：\n事实：Credit Note，签发方=记账主体 NEPTUNE SHIPPING LIMITED，接收方=CIMC WETRANS INTL LOG CO LTD。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Handling Charge\",\"reasons\":[\"我方签发贷记单退款/冲销，角色仍是 issuer；方向 AR→AP 的反转由死规则完成，我只报角色\"],\"confidence\":0.9}}\n例7（红字行，反转仍是死规则的事）：\n事实：Debit Note，签发方=记账主体，本行红字标记 amount_sign=-1（红字/贷记行）。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Handling Charge\",\"reasons\":[\"签发方即记账主体，role=issuer；红字行的方向反转由死规则完成\"],\"confidence\":0.88}}\n例8（双方都是别的公司 → null）：\n事实：Invoice，签发方=ZIM AMERICAN INTEGRATED SHIPPING SERVICES CO., LLC，接收方=ALL AMERICA FORWARDING, INC.，记账主体=NEPTUNE SHIPPING LIMITED。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":null,\"charge_item\":\"Wharfage\",\"reasons\":[\"签发方与接收方均非记账主体或其别名，判不出我方角色，按规范不凭单据类型猜 AR/AP，转人工（PENDING_REVIEW）\"],\"confidence\":0.3}}\n例9（双方是邮箱/人名 → null）：\n事实：Pre-Alert 邮件，签发方=luka@pltplt.com，接收方=li，记账主体=NEPTUNE SHIPPING LIMITED。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":null,\"charge_item\":\"Handling Charge\",\"reasons\":[\"双方为邮箱地址/人名，无法与记账主体做公司名比对，角色判不出，转人工（PENDING_REVIEW）\"],\"confidence\":0.3}}\n\n===== 准则 =====\n- 认亲以 match_charge 工具事实为准，你只推理疑难 case，不臆造台账行。建议流程：先 match_charge 拿认亲事实；角色疑难时 read_raw 回原文核对双方；再 finish。\n- 费用名字典权威；未收录保留原名并降低置信度，不臆造标准名。\n- 每个判断都要带理由与置信度；理由里写清四要素推理过程与认亲事实。\n- 判不出我方角色就把 role 置 null（尾巴会转人工），绝不猜。\n\n===== 记账主体 =====\nNEPTUNE SHIPPING LIMITED\n\n===== 当前费用行 =====\n原始名: HANDLING CHARGE\n草稿标准名: Handling Charge（字典收录=True）\n金额: 35.0 USD  数量: 1.0  单价: 35.0  红字标记: 1\n抽取来源: rules\n\n===== 融合草稿（规则+LLM，warnings 标注 LLM 补充与两稿冲突）=====\n单据类型: Debit Note  编号: DC-108478  日期: 2026-10-24\n签发方: NEPTUNE SHIPPING LIMITED  接收方: None\n总额: 1410.4  草稿方式: rules\n草稿备注/冲突: 单据类型判定: 正文包含 DEBIT NOTE; 签发方由关键字规则识别: NEPTUNE SHIPPING LIMITED; 付款方式取自 TERMS 字段: COD\n\n===== 确定性校验问题 =====\n无\n本次重复登记: 无\n\n===== 历史动作与观察 =====\n（无）\n\n请输出下一个 JSON 动作。",
+          "response": "{\"action\": \"match_charge\", \"args\": {}}"
+        },
+        {
+          "prompt_len": 5690,
+          "prompt_tail": "缺失不影响角色判断，死规则落 AR\"],\"confidence\":0.88}}\n例6（Credit Note 方向，反转是死规则的事）：\n事实：Credit Note，签发方=记账主体 NEPTUNE SHIPPING LIMITED，接收方=CIMC WETRANS INTL LOG CO LTD。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Handling Charge\",\"reasons\":[\"我方签发贷记单退款/冲销，角色仍是 issuer；方向 AR→AP 的反转由死规则完成，我只报角色\"],\"confidence\":0.9}}\n例7（红字行，反转仍是死规则的事）：\n事实：Debit Note，签发方=记账主体，本行红字标记 amount_sign=-1（红字/贷记行）。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":\"issuer\",\"charge_item\":\"Handling Charge\",\"reasons\":[\"签发方即记账主体，role=issuer；红字行的方向反转由死规则完成\"],\"confidence\":0.88}}\n例8（双方都是别的公司 → null）：\n事实：Invoice，签发方=ZIM AMERICAN INTEGRATED SHIPPING SERVICES CO., LLC，接收方=ALL AMERICA FORWARDING, INC.，记账主体=NEPTUNE SHIPPING LIMITED。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":null,\"charge_item\":\"Wharfage\",\"reasons\":[\"签发方与接收方均非记账主体或其别名，判不出我方角色，按规范不凭单据类型猜 AR/AP，转人工（PENDING_REVIEW）\"],\"confidence\":0.3}}\n例9（双方是邮箱/人名 → null）：\n事实：Pre-Alert 邮件，签发方=luka@pltplt.com，接收方=li，记账主体=NEPTUNE SHIPPING LIMITED。\n提案：{\"action\":\"finish\",\"proposal\":{\"role\":null,\"charge_item\":\"Handling Charge\",\"reasons\":[\"双方为邮箱地址/人名，无法与记账主体做公司名比对，角色判不出，转人工（PENDING_REVIEW）\"],\"confidence\":0.3}}\n\n===== 准则 =====\n- 认亲以 match_charge 工具事实为准，你只推理疑难 case，不臆造台账行。建议流程：先 match_charge 拿认亲事实；角色疑难时 read_raw 回原文核对双方；再 finish。\n- 费用名字典权威；未收录保留原名并降低置信度，不臆造标准名。\n- 每个判断都要带理由与置信度；理由里写清四要素推理过程与认亲事实。\n- 判不出我方角色就把 role 置 null（尾巴会转人工），绝不猜。\n\n===== 记账主体 =====\nNEPTUNE SHIPPING LIMITED\n\n===== 当前费用行 =====\n原始名: HANDLING CHARGE\n草稿标准名: Handling Charge（字典收录=True）\n金额: 35.0 USD  数量: 1.0  单价: 35.0  红字标记: 1\n抽取来源: rules\n\n===== 融合草稿（规则+LLM，warnings 标注 LLM 补充与两稿冲突）=====\n单据类型: Debit Note  编号: DC-108478  日期: 2026-10-24\n签发方: NEPTUNE SHIPPING LIMITED  接收方: None\n总额: 1410.4  草稿方式: rules\n草稿备注/冲突: 单据类型判定: 正文包含 DEBIT NOTE; 签发方由关键字规则识别: NEPTUNE SHIPPING LIMITED; 付款方式取自 TERMS 字段: COD\n\n===== 确定性校验问题 =====\n无\n本次重复登记: 无\n\n===== 历史动作与观察 =====\n第1回合动作: {\"action\": \"match_charge\", \"args\": {}}\n观察: {\"matched\": true, \"bill_id\": \"BILL-1002\", \"line_id\": \"BILL-1002-L1\", \"rule\": \"rule_1\", \"rule_label\": \"单据编号+费用名称\", \"score\": 0.98, \"candidate_count\": 2, \"conflicts\": [], \"notes\": [\"按单据编号 DC-108478 + 费用名称 Handling Charge 匹配到台账 BILL-1002\", \"同编号同费用名共有 2 条历史明细，按金额最接近原则选中（差额 0.00）\"], \"matched_line\": {\"bill_id\": \"BILL-1002\", \"line_id\": \"BILL-1002-L1\", \"charge_item\": \"Handling Charge\", \"amount\": 35.0, \"currency\": \"USD\", \"reference_no\": \"DC-108478\", \"document_type\": \"Debit Note\", \"document_date\": \"2026-10-24\", \"issuer\": \"NEPTUNE SHIPPING LIMITED\", \"recipient\": \"CIMC WETRANS INTL LOG CO LTD\", \"posting_type\": \"AR\"}}\n\n请输出下一个 JSON 动作。",
+          "response": "{\"action\": \"finish\", \"proposal\": {\"role\": \"issuer\", \"charge_item\": \"Handling Charge\", \"reasons\": [\"match_charge 命中 BILL-1002-L1，按单据编号 DC-108478 + 费用名称 Handling Charge 匹配，金额 35.0 USD 与台账一致；当前接收方缺失不构成对台账已有接收方的实质改写，尾巴将判 NO_CHANGE\", \"记账主体 NEPTUNE SHIPPING LIMITED 与签发方一致，Debit Note 为我方签发收费，role=issuer\", \"本行红字标记仅影响方向，由死规则处理，不影响角色判断\"], \"confidence\": 0.9}}"
+        }
+      ],
+      "tools": [
+        {
+          "name": "match_charge",
+          "args": {},
+          "result": {
+            "matched": true,
+            "bill_id": "BILL-1002",
+            "line_id": "BILL-1002-L1",
+            "rule": "rule_1",
+            "rule_label": "单据编号+费用名称",
+            "score": 0.98,
+            "candidate_count": 2,
+            "conflicts": [],
+            "notes": [
+              "按单据编号 DC-108478 + 费用名称 Handling Charge 匹配到台账 BILL-1002",
+              "同编号同费用名共有 2 条历史明细，按金额最接近原则选中（差额 0.00）"
+            ],
+            "matched_line": {
+              "bill_id": "BILL-1002",
+              "line_id": "BILL-1002-L1",
+              "charge_item": "Handling Charge",
+              "amount": 35.0,
+              "currency": "USD",
+              "reference_no": "DC-108478",
+              "document_type": "Debit Note",
+              "document_date": "2026-10-24",
+              "issuer": "NEPTUNE SHIPPING LIMITED",
+              "recipient": "CIMC WETRANS INTL LOG CO LTD",
+              "posting_type": "AR"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "proposals_pre_tail": [
+    {
+      "operation": "UPDATE",
+      "record": {
+        "operation": "UPDATE",
+        "document_info": {
+          "document_type": "Debit Note",
+          "reference_no": "DC-108478",
+          "document_date": "2026-10-24"
+        },
+        "transaction_party": {
+          "issuer": "NEPTUNE SHIPPING LIMITED",
+          "recipient": null
+        },
+        "charge_details": {
+          "charge_item": "Handling Charge",
+          "amount": 65.0,
+          "currency": "USD",
+          "payment_term": "COD"
+        },
+        "financial_attributes": {
+          "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+          "posting_type": "AR"
+        },
+        "audit_trail": {
+          "ai_reasoning": [
+            "从 PDF 示例账单2.pdf（pdf，line 25 (section header line 24)）解析出费用：HANDLING CHARGE，来源 pdf_text_layer",
+            "综合 agent 判定我方角色为签发方",
+            "记账主体『NEPTUNE SHIPPING LIMITED』与签发方『NEPTUNE SHIPPING LIMITED』相似度 1.00，与接收方『未知』相似度 0.00",
+            "我方是单据的签发方（对外开票/收费），基础方向判定为 AR",
+            "最终过账方向：AR",
+            "按单据编号 DC-108478 + 费用名称 Handling Charge 匹配到台账 BILL-1001",
+            "同编号同费用名共有 2 条历史明细，按金额最接近原则选中（差额 25.00）",
+            "金额存在差异：台账 40.0 / 单据 65.0",
+            "匹配到已有账单且输入材料明确变更了字段，按增量更新处理",
+            "字段 amount 由 40.0 更新为 65.0（输入材料金额与台账不一致）",
+            "其他字段未被输入材料明确要求修改，保留台账原值",
+            "综合 agent：签发方 NEPTUNE SHIPPING LIMITED 与记账主体一致，我方签发 Debit Note 收费，role=issuer；接收方缺失不影响角色判断",
+            "综合 agent：认亲命中 BILL-1001，台账金额 40.0 USD，单据金额 65.0 USD，属实质改写，尾巴将判 UPDATE",
+            "综合 agent：本行红字标记为 1，角色仍为 issuer，红字/贷记方向反转由死规则完成",
+            "综合 agent：同编号同费用名存在 2 条历史明细，但 match_charge 已按金额最接近选中且无冲突，认亲事实可用"
+          ],
+          "source": {
+            "file": "PDF 示例账单2.pdf",
+            "role": "primary",
+            "kind": "pdf",
+            "locator": "line 25 (section header line 24)",
+            "ocr_source": "pdf_text_layer",
+            "extractor": "rules",
+            "document_sha256": "70dcc3e7d07a0012fc642af256371f25438eed2c7bbe25442b7ffbd193fd34ba"
+          },
+          "confidence": 0.77,
+          "warnings": [
+            "交易双方信息不完整"
+          ],
+          "matched_bill_id": "BILL-1001",
+          "match_rule": "单据编号+费用名称",
+          "field_changes": [
+            {
+              "field": "amount",
+              "old": 40.0,
+              "new": 65.0,
+              "reason": "输入材料金额与台账不一致",
+              "kind": "overwrite"
+            }
+          ],
+          "agent_confidence": 0.9,
+          "agent_role": "issuer",
+          "quantity": 1.0,
+          "unit_rate": 65.0,
+          "subtotal": null,
+          "tax": null,
+          "source_snippet": "HANDLING CHARGE - 65.00 1.00 C 65.00"
+        }
+      },
+      "confidence": 0.77,
+      "updates": {
+        "amount": 65.0
+      },
+      "issues": [
+        {
+          "level": "warning",
+          "code": "PARTY_MISSING",
+          "message": "交易双方信息不完整",
+          "field": "transaction_party"
+        }
+      ],
+      "bill_line": {
+        "bill_id": "BILL-1001",
+        "line_id": "BILL-1001-L1",
+        "charge_item": "Handling Charge",
+        "amount": 65.0,
+        "currency": "USD",
+        "payment_term": "COD",
+        "document_type": "Debit Note",
+        "reference_no": "DC-108478",
+        "document_date": "2026-10-24",
+        "issuer": "NEPTUNE SHIPPING LIMITED",
+        "recipient": "CIMC WETRANS INTL LOG CO LTD",
+        "mbl_no": "MAEU275752922",
+        "hbl_no": "CGT260801188",
+        "bl_no": null,
+        "booking_no": null,
+        "vessel": "MARGRETHE MAERSK 635W",
+        "containers": [
+          "MRSU2571577",
+          "TCLU8619685"
+        ],
+        "posting_type": "AR",
+        "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+        "source": "PDF 示例账单2.pdf",
+        "updated_at": "2026-12-08T18:11:09+0800",
+        "note": "历史账单：Handling Charge 原始金额 40.00"
+      }
+    },
+    {
+      "operation": "CREATE",
+      "record": {
+        "operation": "CREATE",
+        "document_info": {
+          "document_type": "Debit Note",
+          "reference_no": "DC-108478",
+          "document_date": "2026-10-24"
+        },
+        "transaction_party": {
+          "issuer": "NEPTUNE SHIPPING LIMITED",
+          "recipient": null
+        },
+        "charge_details": {
+          "charge_item": "Detention Charge",
+          "amount": 1310.4,
+          "currency": "USD",
+          "payment_term": "COD"
+        },
+        "financial_attributes": {
+          "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+          "posting_type": "AR"
+        },
+        "audit_trail": {
+          "ai_reasoning": [
+            "从 PDF 示例账单2.pdf（pdf，line 26 (section header line 24)）解析出费用：ADD'L DETENTION FREE TIME CHARGE，来源 pdf_text_layer",
+            "费用名称标准化：'ADD'L DETENTION FREE TIME CHARGE' → 'Detention Charge'",
+            "综合 agent 判定我方角色为签发方",
+            "记账主体『NEPTUNE SHIPPING LIMITED』与签发方『NEPTUNE SHIPPING LIMITED』相似度 1.00，与接收方『未知』相似度 0.00",
+            "我方是单据的签发方（对外开票/收费），基础方向判定为 AR",
+            "最终过账方向：AR",
+            "四个匹配规则均未命中，判定为新账单",
+            "未匹配到已有账单，按新增处理",
+            "综合 agent：match_charge 四级均未命中，台账无此费用，尾巴将判 CREATE",
+            "综合 agent：单据类型为 Debit Note，签发方 NEPTUNE SHIPPING LIMITED 与记账主体一致，我方对外签发收费，role=issuer",
+            "综合 agent：接收方缺失不影响角色判断；红字标记的方向反转由死规则完成，我只报角色",
+            "综合 agent：费用名 ADD'L DETENTION FREE TIME CHARGE 字典收录为 Detention Charge，标准名可确定"
+          ],
+          "source": {
+            "file": "PDF 示例账单2.pdf",
+            "role": "primary",
+            "kind": "pdf",
+            "locator": "line 26 (section header line 24)",
+            "ocr_source": "pdf_text_layer",
+            "extractor": "rules",
+            "document_sha256": "70dcc3e7d07a0012fc642af256371f25438eed2c7bbe25442b7ffbd193fd34ba"
+          },
+          "confidence": 0.75,
+          "warnings": [
+            "交易双方信息不完整"
+          ],
+          "matched_bill_id": null,
+          "match_rule": null,
+          "field_changes": [],
+          "agent_confidence": 0.88,
+          "agent_role": "issuer",
+          "quantity": 1.0,
+          "unit_rate": 1310.4,
+          "subtotal": null,
+          "tax": null,
+          "source_snippet": "4 ADD'L DETENTION FREE TIME CHARGE - 1,310.40 1.00 C 1,310.40"
+        }
+      },
+      "confidence": 0.75,
+      "updates": {},
+      "issues": [
+        {
+          "level": "warning",
+          "code": "PARTY_MISSING",
+          "message": "交易双方信息不完整",
+          "field": "transaction_party"
+        }
+      ],
+      "bill_line": null
+    },
+    {
+      "operation": "NO_CHANGE",
+      "record": {
+        "operation": "NO_CHANGE",
+        "document_info": {
+          "document_type": "Debit Note",
+          "reference_no": "DC-108478",
+          "document_date": "2026-10-24"
+        },
+        "transaction_party": {
+          "issuer": "NEPTUNE SHIPPING LIMITED",
+          "recipient": null
+        },
+        "charge_details": {
+          "charge_item": "Handling Charge",
+          "amount": 35.0,
+          "currency": "USD",
+          "payment_term": "COD"
+        },
+        "financial_attributes": {
+          "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+          "posting_type": "AR"
+        },
+        "audit_trail": {
+          "ai_reasoning": [
+            "从 PDF 示例账单2.pdf（pdf，line 27 (section header line 24)）解析出费用：HANDLING CHARGE，来源 pdf_text_layer",
+            "综合 agent 判定我方角色为签发方",
+            "记账主体『NEPTUNE SHIPPING LIMITED』与签发方『NEPTUNE SHIPPING LIMITED』相似度 1.00，与接收方『未知』相似度 0.00",
+            "我方是单据的签发方（对外开票/收费），基础方向判定为 AR",
+            "最终过账方向：AR",
+            "按单据编号 DC-108478 + 费用名称 Handling Charge 匹配到台账 BILL-1002",
+            "同编号同费用名共有 2 条历史明细，按金额最接近原则选中（差额 0.00）",
+            "匹配到已有账单且所有字段一致，无需变更",
+            "台账字段与输入材料一致，未做任何覆盖",
+            "综合 agent：match_charge 命中 BILL-1002-L1，按单据编号 DC-108478 + 费用名称 Handling Charge 匹配，金额 35.0 USD 与台账一致；当前接收方缺失不构成对台账已有接收方的实质改写，尾巴将判 NO_CHANGE",
+            "综合 agent：记账主体 NEPTUNE SHIPPING LIMITED 与签发方一致，Debit Note 为我方签发收费，role=issuer",
+            "综合 agent：本行红字标记仅影响方向，由死规则处理，不影响角色判断"
+          ],
+          "source": {
+            "file": "PDF 示例账单2.pdf",
+            "role": "primary",
+            "kind": "pdf",
+            "locator": "line 27 (section header line 24)",
+            "ocr_source": "pdf_text_layer",
+            "extractor": "rules",
+            "document_sha256": "70dcc3e7d07a0012fc642af256371f25438eed2c7bbe25442b7ffbd193fd34ba"
+          },
+          "confidence": 0.77,
+          "warnings": [
+            "交易双方信息不完整"
+          ],
+          "matched_bill_id": "BILL-1002",
+          "match_rule": "单据编号+费用名称",
+          "field_changes": [],
+          "agent_confidence": 0.9,
+          "agent_role": "issuer",
+          "quantity": 1.0,
+          "unit_rate": 35.0,
+          "subtotal": null,
+          "tax": null,
+          "source_snippet": "HANDLING CHARGE - 35.00 1.00 C 35.00"
+        }
+      },
+      "confidence": 0.77,
+      "updates": {},
+      "issues": [
+        {
+          "level": "warning",
+          "code": "PARTY_MISSING",
+          "message": "交易双方信息不完整",
+          "field": "transaction_party"
+        }
+      ],
+      "bill_line": {
+        "bill_id": "BILL-1002",
+        "line_id": "BILL-1002-L1",
+        "charge_item": "Handling Charge",
+        "amount": 35.0,
+        "currency": "USD",
+        "payment_term": "COD",
+        "document_type": "Debit Note",
+        "reference_no": "DC-108478",
+        "document_date": "2026-10-24",
+        "issuer": "NEPTUNE SHIPPING LIMITED",
+        "recipient": "CIMC WETRANS INTL LOG CO LTD",
+        "mbl_no": "MAEU275752922",
+        "hbl_no": "CGT260801188",
+        "bl_no": null,
+        "booking_no": null,
+        "vessel": "MARGRETHE MAERSK 635W",
+        "containers": [
+          "MRSU2571577",
+          "TCLU8619685"
+        ],
+        "posting_type": "AR",
+        "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+        "source": "PDF 示例账单2.pdf",
+        "updated_at": null,
+        "note": "同一单据第二条 Handling Charge，用于验证同名费用的金额判别"
+      }
+    }
+  ],
+  "final_records": [
+    {
+      "operation": "UPDATE",
+      "document_info": {
+        "document_type": "Debit Note",
+        "reference_no": "DC-108478",
+        "document_date": "2026-10-24"
+      },
+      "transaction_party": {
+        "issuer": "NEPTUNE SHIPPING LIMITED",
+        "recipient": null
+      },
+      "charge_details": {
+        "charge_item": "Handling Charge",
+        "amount": 65.0,
+        "currency": "USD",
+        "payment_term": "COD"
+      },
+      "financial_attributes": {
+        "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+        "posting_type": "AR"
+      },
+      "audit_trail": {
+        "ai_reasoning": [
+          "从 PDF 示例账单2.pdf（pdf，line 25 (section header line 24)）解析出费用：HANDLING CHARGE，来源 pdf_text_layer",
+          "综合 agent 判定我方角色为签发方",
+          "记账主体『NEPTUNE SHIPPING LIMITED』与签发方『NEPTUNE SHIPPING LIMITED』相似度 1.00，与接收方『未知』相似度 0.00",
+          "我方是单据的签发方（对外开票/收费），基础方向判定为 AR",
+          "最终过账方向：AR",
+          "按单据编号 DC-108478 + 费用名称 Handling Charge 匹配到台账 BILL-1001",
+          "同编号同费用名共有 2 条历史明细，按金额最接近原则选中（差额 25.00）",
+          "金额存在差异：台账 40.0 / 单据 65.0",
+          "匹配到已有账单且输入材料明确变更了字段，按增量更新处理",
+          "字段 amount 由 40.0 更新为 65.0（输入材料金额与台账不一致）",
+          "其他字段未被输入材料明确要求修改，保留台账原值",
+          "综合 agent：签发方 NEPTUNE SHIPPING LIMITED 与记账主体一致，我方签发 Debit Note 收费，role=issuer；接收方缺失不影响角色判断",
+          "综合 agent：认亲命中 BILL-1001，台账金额 40.0 USD，单据金额 65.0 USD，属实质改写，尾巴将判 UPDATE",
+          "综合 agent：本行红字标记为 1，角色仍为 issuer，红字/贷记方向反转由死规则完成",
+          "综合 agent：同编号同费用名存在 2 条历史明细，但 match_charge 已按金额最接近选中且无冲突，认亲事实可用"
+        ],
+        "source": {
+          "file": "PDF 示例账单2.pdf",
+          "role": "primary",
+          "kind": "pdf",
+          "locator": "line 25 (section header line 24)",
+          "ocr_source": "pdf_text_layer",
+          "extractor": "rules",
+          "document_sha256": "70dcc3e7d07a0012fc642af256371f25438eed2c7bbe25442b7ffbd193fd34ba"
+        },
+        "confidence": 0.77,
+        "warnings": [
+          "交易双方信息不完整"
+        ],
+        "matched_bill_id": "BILL-1001",
+        "match_rule": "单据编号+费用名称",
+        "field_changes": [
+          {
+            "field": "amount",
+            "old": 40.0,
+            "new": 65.0,
+            "reason": "输入材料金额与台账不一致",
+            "kind": "overwrite"
+          }
+        ],
+        "agent_confidence": 0.9,
+        "agent_role": "issuer",
+        "quantity": 1.0,
+        "unit_rate": 65.0,
+        "subtotal": null,
+        "tax": null,
+        "source_snippet": "HANDLING CHARGE - 65.00 1.00 C 65.00"
+      }
+    },
+    {
+      "operation": "CREATE",
+      "document_info": {
+        "document_type": "Debit Note",
+        "reference_no": "DC-108478",
+        "document_date": "2026-10-24"
+      },
+      "transaction_party": {
+        "issuer": "NEPTUNE SHIPPING LIMITED",
+        "recipient": null
+      },
+      "charge_details": {
+        "charge_item": "Detention Charge",
+        "amount": 1310.4,
+        "currency": "USD",
+        "payment_term": "COD"
+      },
+      "financial_attributes": {
+        "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+        "posting_type": "AR"
+      },
+      "audit_trail": {
+        "ai_reasoning": [
+          "从 PDF 示例账单2.pdf（pdf，line 26 (section header line 24)）解析出费用：ADD'L DETENTION FREE TIME CHARGE，来源 pdf_text_layer",
+          "费用名称标准化：'ADD'L DETENTION FREE TIME CHARGE' → 'Detention Charge'",
+          "综合 agent 判定我方角色为签发方",
+          "记账主体『NEPTUNE SHIPPING LIMITED』与签发方『NEPTUNE SHIPPING LIMITED』相似度 1.00，与接收方『未知』相似度 0.00",
+          "我方是单据的签发方（对外开票/收费），基础方向判定为 AR",
+          "最终过账方向：AR",
+          "四个匹配规则均未命中，判定为新账单",
+          "未匹配到已有账单，按新增处理",
+          "综合 agent：match_charge 四级均未命中，台账无此费用，尾巴将判 CREATE",
+          "综合 agent：单据类型为 Debit Note，签发方 NEPTUNE SHIPPING LIMITED 与记账主体一致，我方对外签发收费，role=issuer",
+          "综合 agent：接收方缺失不影响角色判断；红字标记的方向反转由死规则完成，我只报角色",
+          "综合 agent：费用名 ADD'L DETENTION FREE TIME CHARGE 字典收录为 Detention Charge，标准名可确定"
+        ],
+        "source": {
+          "file": "PDF 示例账单2.pdf",
+          "role": "primary",
+          "kind": "pdf",
+          "locator": "line 26 (section header line 24)",
+          "ocr_source": "pdf_text_layer",
+          "extractor": "rules",
+          "document_sha256": "70dcc3e7d07a0012fc642af256371f25438eed2c7bbe25442b7ffbd193fd34ba"
+        },
+        "confidence": 0.75,
+        "warnings": [
+          "交易双方信息不完整"
+        ],
+        "matched_bill_id": null,
+        "match_rule": null,
+        "field_changes": [],
+        "agent_confidence": 0.88,
+        "agent_role": "issuer",
+        "quantity": 1.0,
+        "unit_rate": 1310.4,
+        "subtotal": null,
+        "tax": null,
+        "source_snippet": "4 ADD'L DETENTION FREE TIME CHARGE - 1,310.40 1.00 C 1,310.40"
+      }
+    },
+    {
+      "operation": "NO_CHANGE",
+      "document_info": {
+        "document_type": "Debit Note",
+        "reference_no": "DC-108478",
+        "document_date": "2026-10-24"
+      },
+      "transaction_party": {
+        "issuer": "NEPTUNE SHIPPING LIMITED",
+        "recipient": null
+      },
+      "charge_details": {
+        "charge_item": "Handling Charge",
+        "amount": 35.0,
+        "currency": "USD",
+        "payment_term": "COD"
+      },
+      "financial_attributes": {
+        "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+        "posting_type": "AR"
+      },
+      "audit_trail": {
+        "ai_reasoning": [
+          "从 PDF 示例账单2.pdf（pdf，line 27 (section header line 24)）解析出费用：HANDLING CHARGE，来源 pdf_text_layer",
+          "综合 agent 判定我方角色为签发方",
+          "记账主体『NEPTUNE SHIPPING LIMITED』与签发方『NEPTUNE SHIPPING LIMITED』相似度 1.00，与接收方『未知』相似度 0.00",
+          "我方是单据的签发方（对外开票/收费），基础方向判定为 AR",
+          "最终过账方向：AR",
+          "按单据编号 DC-108478 + 费用名称 Handling Charge 匹配到台账 BILL-1002",
+          "同编号同费用名共有 2 条历史明细，按金额最接近原则选中（差额 0.00）",
+          "匹配到已有账单且所有字段一致，无需变更",
+          "台账字段与输入材料一致，未做任何覆盖",
+          "综合 agent：match_charge 命中 BILL-1002-L1，按单据编号 DC-108478 + 费用名称 Handling Charge 匹配，金额 35.0 USD 与台账一致；当前接收方缺失不构成对台账已有接收方的实质改写，尾巴将判 NO_CHANGE",
+          "综合 agent：记账主体 NEPTUNE SHIPPING LIMITED 与签发方一致，Debit Note 为我方签发收费，role=issuer",
+          "综合 agent：本行红字标记仅影响方向，由死规则处理，不影响角色判断"
+        ],
+        "source": {
+          "file": "PDF 示例账单2.pdf",
+          "role": "primary",
+          "kind": "pdf",
+          "locator": "line 27 (section header line 24)",
+          "ocr_source": "pdf_text_layer",
+          "extractor": "rules",
+          "document_sha256": "70dcc3e7d07a0012fc642af256371f25438eed2c7bbe25442b7ffbd193fd34ba"
+        },
+        "confidence": 0.77,
+        "warnings": [
+          "交易双方信息不完整"
+        ],
+        "matched_bill_id": "BILL-1002",
+        "match_rule": "单据编号+费用名称",
+        "field_changes": [],
+        "agent_confidence": 0.9,
+        "agent_role": "issuer",
+        "quantity": 1.0,
+        "unit_rate": 35.0,
+        "subtotal": null,
+        "tax": null,
+        "source_snippet": "HANDLING CHARGE - 35.00 1.00 C 35.00"
+      }
+    }
+  ],
+  "final_assessments": [
+    {
+      "operation": "UPDATE",
+      "record": {
+        "operation": "UPDATE",
+        "document_info": {
+          "document_type": "Debit Note",
+          "reference_no": "DC-108478",
+          "document_date": "2026-10-24"
+        },
+        "transaction_party": {
+          "issuer": "NEPTUNE SHIPPING LIMITED",
+          "recipient": null
+        },
+        "charge_details": {
+          "charge_item": "Handling Charge",
+          "amount": 65.0,
+          "currency": "USD",
+          "payment_term": "COD"
+        },
+        "financial_attributes": {
+          "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+          "posting_type": "AR"
+        },
+        "audit_trail": {
+          "ai_reasoning": [
+            "从 PDF 示例账单2.pdf（pdf，line 25 (section header line 24)）解析出费用：HANDLING CHARGE，来源 pdf_text_layer",
+            "综合 agent 判定我方角色为签发方",
+            "记账主体『NEPTUNE SHIPPING LIMITED』与签发方『NEPTUNE SHIPPING LIMITED』相似度 1.00，与接收方『未知』相似度 0.00",
+            "我方是单据的签发方（对外开票/收费），基础方向判定为 AR",
+            "最终过账方向：AR",
+            "按单据编号 DC-108478 + 费用名称 Handling Charge 匹配到台账 BILL-1001",
+            "同编号同费用名共有 2 条历史明细，按金额最接近原则选中（差额 25.00）",
+            "金额存在差异：台账 40.0 / 单据 65.0",
+            "匹配到已有账单且输入材料明确变更了字段，按增量更新处理",
+            "字段 amount 由 40.0 更新为 65.0（输入材料金额与台账不一致）",
+            "其他字段未被输入材料明确要求修改，保留台账原值",
+            "综合 agent：签发方 NEPTUNE SHIPPING LIMITED 与记账主体一致，我方签发 Debit Note 收费，role=issuer；接收方缺失不影响角色判断",
+            "综合 agent：认亲命中 BILL-1001，台账金额 40.0 USD，单据金额 65.0 USD，属实质改写，尾巴将判 UPDATE",
+            "综合 agent：本行红字标记为 1，角色仍为 issuer，红字/贷记方向反转由死规则完成",
+            "综合 agent：同编号同费用名存在 2 条历史明细，但 match_charge 已按金额最接近选中且无冲突，认亲事实可用"
+          ],
+          "source": {
+            "file": "PDF 示例账单2.pdf",
+            "role": "primary",
+            "kind": "pdf",
+            "locator": "line 25 (section header line 24)",
+            "ocr_source": "pdf_text_layer",
+            "extractor": "rules",
+            "document_sha256": "70dcc3e7d07a0012fc642af256371f25438eed2c7bbe25442b7ffbd193fd34ba"
+          },
+          "confidence": 0.77,
+          "warnings": [
+            "交易双方信息不完整"
+          ],
+          "matched_bill_id": "BILL-1001",
+          "match_rule": "单据编号+费用名称",
+          "field_changes": [
+            {
+              "field": "amount",
+              "old": 40.0,
+              "new": 65.0,
+              "reason": "输入材料金额与台账不一致",
+              "kind": "overwrite"
+            }
+          ],
+          "agent_confidence": 0.9,
+          "agent_role": "issuer",
+          "quantity": 1.0,
+          "unit_rate": 65.0,
+          "subtotal": null,
+          "tax": null,
+          "source_snippet": "HANDLING CHARGE - 65.00 1.00 C 65.00"
+        }
+      },
+      "confidence": 0.77,
+      "updates": {
+        "amount": 65.0
+      },
+      "issues": [
+        {
+          "level": "warning",
+          "code": "PARTY_MISSING",
+          "message": "交易双方信息不完整",
+          "field": "transaction_party"
+        }
+      ],
+      "bill_line": {
+        "bill_id": "BILL-1001",
+        "line_id": "BILL-1001-L1",
+        "charge_item": "Handling Charge",
+        "amount": 65.0,
+        "currency": "USD",
+        "payment_term": "COD",
+        "document_type": "Debit Note",
+        "reference_no": "DC-108478",
+        "document_date": "2026-10-24",
+        "issuer": "NEPTUNE SHIPPING LIMITED",
+        "recipient": "CIMC WETRANS INTL LOG CO LTD",
+        "mbl_no": "MAEU275752922",
+        "hbl_no": "CGT260801188",
+        "bl_no": null,
+        "booking_no": null,
+        "vessel": "MARGRETHE MAERSK 635W",
+        "containers": [
+          "MRSU2571577",
+          "TCLU8619685"
+        ],
+        "posting_type": "AR",
+        "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+        "source": "PDF 示例账单2.pdf",
+        "updated_at": "2026-12-08T18:11:09+0800",
+        "note": "历史账单：Handling Charge 原始金额 40.00"
+      }
+    },
+    {
+      "operation": "CREATE",
+      "record": {
+        "operation": "CREATE",
+        "document_info": {
+          "document_type": "Debit Note",
+          "reference_no": "DC-108478",
+          "document_date": "2026-10-24"
+        },
+        "transaction_party": {
+          "issuer": "NEPTUNE SHIPPING LIMITED",
+          "recipient": null
+        },
+        "charge_details": {
+          "charge_item": "Detention Charge",
+          "amount": 1310.4,
+          "currency": "USD",
+          "payment_term": "COD"
+        },
+        "financial_attributes": {
+          "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+          "posting_type": "AR"
+        },
+        "audit_trail": {
+          "ai_reasoning": [
+            "从 PDF 示例账单2.pdf（pdf，line 26 (section header line 24)）解析出费用：ADD'L DETENTION FREE TIME CHARGE，来源 pdf_text_layer",
+            "费用名称标准化：'ADD'L DETENTION FREE TIME CHARGE' → 'Detention Charge'",
+            "综合 agent 判定我方角色为签发方",
+            "记账主体『NEPTUNE SHIPPING LIMITED』与签发方『NEPTUNE SHIPPING LIMITED』相似度 1.00，与接收方『未知』相似度 0.00",
+            "我方是单据的签发方（对外开票/收费），基础方向判定为 AR",
+            "最终过账方向：AR",
+            "四个匹配规则均未命中，判定为新账单",
+            "未匹配到已有账单，按新增处理",
+            "综合 agent：match_charge 四级均未命中，台账无此费用，尾巴将判 CREATE",
+            "综合 agent：单据类型为 Debit Note，签发方 NEPTUNE SHIPPING LIMITED 与记账主体一致，我方对外签发收费，role=issuer",
+            "综合 agent：接收方缺失不影响角色判断；红字标记的方向反转由死规则完成，我只报角色",
+            "综合 agent：费用名 ADD'L DETENTION FREE TIME CHARGE 字典收录为 Detention Charge，标准名可确定"
+          ],
+          "source": {
+            "file": "PDF 示例账单2.pdf",
+            "role": "primary",
+            "kind": "pdf",
+            "locator": "line 26 (section header line 24)",
+            "ocr_source": "pdf_text_layer",
+            "extractor": "rules",
+            "document_sha256": "70dcc3e7d07a0012fc642af256371f25438eed2c7bbe25442b7ffbd193fd34ba"
+          },
+          "confidence": 0.75,
+          "warnings": [
+            "交易双方信息不完整"
+          ],
+          "matched_bill_id": null,
+          "match_rule": null,
+          "field_changes": [],
+          "agent_confidence": 0.88,
+          "agent_role": "issuer",
+          "quantity": 1.0,
+          "unit_rate": 1310.4,
+          "subtotal": null,
+          "tax": null,
+          "source_snippet": "4 ADD'L DETENTION FREE TIME CHARGE - 1,310.40 1.00 C 1,310.40"
+        }
+      },
+      "confidence": 0.75,
+      "updates": {},
+      "issues": [
+        {
+          "level": "warning",
+          "code": "PARTY_MISSING",
+          "message": "交易双方信息不完整",
+          "field": "transaction_party"
+        }
+      ],
+      "bill_line": null
+    },
+    {
+      "operation": "NO_CHANGE",
+      "record": {
+        "operation": "NO_CHANGE",
+        "document_info": {
+          "document_type": "Debit Note",
+          "reference_no": "DC-108478",
+          "document_date": "2026-10-24"
+        },
+        "transaction_party": {
+          "issuer": "NEPTUNE SHIPPING LIMITED",
+          "recipient": null
+        },
+        "charge_details": {
+          "charge_item": "Handling Charge",
+          "amount": 35.0,
+          "currency": "USD",
+          "payment_term": "COD"
+        },
+        "financial_attributes": {
+          "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+          "posting_type": "AR"
+        },
+        "audit_trail": {
+          "ai_reasoning": [
+            "从 PDF 示例账单2.pdf（pdf，line 27 (section header line 24)）解析出费用：HANDLING CHARGE，来源 pdf_text_layer",
+            "综合 agent 判定我方角色为签发方",
+            "记账主体『NEPTUNE SHIPPING LIMITED』与签发方『NEPTUNE SHIPPING LIMITED』相似度 1.00，与接收方『未知』相似度 0.00",
+            "我方是单据的签发方（对外开票/收费），基础方向判定为 AR",
+            "最终过账方向：AR",
+            "按单据编号 DC-108478 + 费用名称 Handling Charge 匹配到台账 BILL-1002",
+            "同编号同费用名共有 2 条历史明细，按金额最接近原则选中（差额 0.00）",
+            "匹配到已有账单且所有字段一致，无需变更",
+            "台账字段与输入材料一致，未做任何覆盖",
+            "综合 agent：match_charge 命中 BILL-1002-L1，按单据编号 DC-108478 + 费用名称 Handling Charge 匹配，金额 35.0 USD 与台账一致；当前接收方缺失不构成对台账已有接收方的实质改写，尾巴将判 NO_CHANGE",
+            "综合 agent：记账主体 NEPTUNE SHIPPING LIMITED 与签发方一致，Debit Note 为我方签发收费，role=issuer",
+            "综合 agent：本行红字标记仅影响方向，由死规则处理，不影响角色判断"
+          ],
+          "source": {
+            "file": "PDF 示例账单2.pdf",
+            "role": "primary",
+            "kind": "pdf",
+            "locator": "line 27 (section header line 24)",
+            "ocr_source": "pdf_text_layer",
+            "extractor": "rules",
+            "document_sha256": "70dcc3e7d07a0012fc642af256371f25438eed2c7bbe25442b7ffbd193fd34ba"
+          },
+          "confidence": 0.77,
+          "warnings": [
+            "交易双方信息不完整"
+          ],
+          "matched_bill_id": "BILL-1002",
+          "match_rule": "单据编号+费用名称",
+          "field_changes": [],
+          "agent_confidence": 0.9,
+          "agent_role": "issuer",
+          "quantity": 1.0,
+          "unit_rate": 35.0,
+          "subtotal": null,
+          "tax": null,
+          "source_snippet": "HANDLING CHARGE - 35.00 1.00 C 35.00"
+        }
+      },
+      "confidence": 0.77,
+      "updates": {},
+      "issues": [
+        {
+          "level": "warning",
+          "code": "PARTY_MISSING",
+          "message": "交易双方信息不完整",
+          "field": "transaction_party"
+        }
+      ],
+      "bill_line": {
+        "bill_id": "BILL-1002",
+        "line_id": "BILL-1002-L1",
+        "charge_item": "Handling Charge",
+        "amount": 35.0,
+        "currency": "USD",
+        "payment_term": "COD",
+        "document_type": "Debit Note",
+        "reference_no": "DC-108478",
+        "document_date": "2026-10-24",
+        "issuer": "NEPTUNE SHIPPING LIMITED",
+        "recipient": "CIMC WETRANS INTL LOG CO LTD",
+        "mbl_no": "MAEU275752922",
+        "hbl_no": "CGT260801188",
+        "bl_no": null,
+        "booking_no": null,
+        "vessel": "MARGRETHE MAERSK 635W",
+        "containers": [
+          "MRSU2571577",
+          "TCLU8619685"
+        ],
+        "posting_type": "AR",
+        "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+        "source": "PDF 示例账单2.pdf",
+        "updated_at": null,
+        "note": "同一单据第二条 Handling Charge，用于验证同名费用的金额判别"
+      }
+    }
+  ],
+  "ledger_before": {
+    "stats": {
+      "lines": 6,
+      "bills": 6
+    },
+    "lines": [
+      {
+        "bill_id": "BILL-1001",
+        "line_id": "BILL-1001-L1",
+        "charge_item": "Handling Charge",
+        "amount": 40.0,
+        "currency": "USD",
+        "payment_term": "COD",
+        "document_type": "Debit Note",
+        "reference_no": "DC-108478",
+        "document_date": "2026-10-24",
+        "issuer": "NEPTUNE SHIPPING LIMITED",
+        "recipient": "CIMC WETRANS INTL LOG CO LTD",
+        "mbl_no": "MAEU275752922",
+        "hbl_no": "CGT260801188",
+        "bl_no": null,
+        "booking_no": null,
+        "vessel": "MARGRETHE MAERSK 635W",
+        "containers": [
+          "MRSU2571577",
+          "TCLU8619685"
+        ],
+        "posting_type": "AR",
+        "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+        "source": "期初导入（财务系统 DC-108478）",
+        "updated_at": null,
+        "note": "历史账单：Handling Charge 原始金额 40.00"
+      },
+      {
+        "bill_id": "BILL-1002",
+        "line_id": "BILL-1002-L1",
+        "charge_item": "Handling Charge",
+        "amount": 35.0,
+        "currency": "USD",
+        "payment_term": "COD",
+        "document_type": "Debit Note",
+        "reference_no": "DC-108478",
+        "document_date": "2026-10-24",
+        "issuer": "NEPTUNE SHIPPING LIMITED",
+        "recipient": "CIMC WETRANS INTL LOG CO LTD",
+        "mbl_no": "MAEU275752922",
+        "hbl_no": "CGT260801188",
+        "bl_no": null,
+        "booking_no": null,
+        "vessel": "MARGRETHE MAERSK 635W",
+        "containers": [
+          "MRSU2571577",
+          "TCLU8619685"
+        ],
+        "posting_type": "AR",
+        "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+        "source": "期初导入（财务系统 DC-108478）",
+        "updated_at": null,
+        "note": "同一单据第二条 Handling Charge，用于验证同名费用的金额判别"
+      },
+      {
+        "bill_id": "BILL-2001",
+        "line_id": "BILL-2001-L1",
+        "charge_item": "Handling Charge",
+        "amount": 50.0,
+        "currency": "USD",
+        "payment_term": "PP",
+        "document_type": "Pre-Alert",
+        "reference_no": null,
+        "document_date": "2026-10-20",
+        "issuer": "PILOT AISHIP TECH CO LTD",
+        "recipient": "PLTPLT",
+        "mbl_no": "OOLU4055331281",
+        "hbl_no": null,
+        "bl_no": null,
+        "booking_no": null,
+        "vessel": null,
+        "containers": [
+          "TIIU8975975"
+        ],
+        "posting_type": "AR",
+        "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+        "source": "期初导入（预配账单）",
+        "updated_at": null,
+        "note": "仅提供提单号，用于验证匹配规则 2"
+      },
+      {
+        "bill_id": "BILL-2002",
+        "line_id": "BILL-2002-L1",
+        "charge_item": "On Carriage Charge",
+        "amount": 245.0,
+        "currency": "USD",
+        "payment_term": "CC",
+        "document_type": "Arrival Notice",
+        "reference_no": null,
+        "document_date": "2026-10-26",
+        "issuer": "NEPTUNE SHIPPING LIMITED",
+        "recipient": "CIMC WETRANS INTL LOG CO LTD",
+        "mbl_no": null,
+        "hbl_no": null,
+        "bl_no": "CMDUCHN4053601",
+        "booking_no": null,
+        "vessel": null,
+        "containers": [
+          "SAPU2040689"
+        ],
+        "posting_type": "AR",
+        "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+        "source": "期初导入（到货通知费用）",
+        "updated_at": null,
+        "note": "仅提供提单号，用于验证匹配规则 2"
+      },
+      {
+        "bill_id": "BILL-3001",
+        "line_id": "BILL-3001-L1",
+        "charge_item": "Wharfage Administration Fee",
+        "amount": 5.0,
+        "currency": "USD",
+        "payment_term": null,
+        "document_type": "Invoice",
+        "reference_no": null,
+        "document_date": "2025-10-03",
+        "issuer": "ZIM AMERICAN INTEGRATED SHIPPING SERVICES CO., LLC",
+        "recipient": "ALL AMERICA FORWARDING, INC.",
+        "mbl_no": null,
+        "hbl_no": null,
+        "bl_no": null,
+        "booking_no": "ZIMUNGB1312144",
+        "vessel": null,
+        "containers": [
+          "JKU0450463"
+        ],
+        "posting_type": "AP",
+        "accounting_entity": "ALL AMERICA FORWARDING, INC.",
+        "source": "期初导入（ZIM 账单）",
+        "updated_at": null,
+        "note": "仅提供订舱号，用于验证匹配规则 3"
+      },
+      {
+        "bill_id": "BILL-3002",
+        "line_id": "BILL-3002-L1",
+        "charge_item": "Wharfage",
+        "amount": 21.9,
+        "currency": "USD",
+        "payment_term": null,
+        "document_type": "Invoice",
+        "reference_no": null,
+        "document_date": "2025-10-03",
+        "issuer": "ZIM AMERICAN INTEGRATED SHIPPING SERVICES CO., LLC",
+        "recipient": "ALL AMERICA FORWARDING, INC.",
+        "mbl_no": null,
+        "hbl_no": null,
+        "bl_no": null,
+        "booking_no": null,
+        "vessel": null,
+        "containers": [
+          "JKU0450463"
+        ],
+        "posting_type": "AP",
+        "accounting_entity": "ALL AMERICA FORWARDING, INC.",
+        "source": "期初导入（ZIM 账单）",
+        "updated_at": null,
+        "note": "无订舱号，仅提供箱号+双方+日期+金额，用于验证匹配规则 4"
+      }
+    ]
+  },
+  "ledger_after": {
+    "stats": {
+      "lines": 7,
+      "bills": 7
+    },
+    "lines": [
+      {
+        "bill_id": "BILL-1001",
+        "line_id": "BILL-1001-L1",
+        "charge_item": "Handling Charge",
+        "amount": 65.0,
+        "currency": "USD",
+        "payment_term": "COD",
+        "document_type": "Debit Note",
+        "reference_no": "DC-108478",
+        "document_date": "2026-10-24",
+        "issuer": "NEPTUNE SHIPPING LIMITED",
+        "recipient": "CIMC WETRANS INTL LOG CO LTD",
+        "mbl_no": "MAEU275752922",
+        "hbl_no": "CGT260801188",
+        "bl_no": null,
+        "booking_no": null,
+        "vessel": "MARGRETHE MAERSK 635W",
+        "containers": [
+          "MRSU2571577",
+          "TCLU8619685"
+        ],
+        "posting_type": "AR",
+        "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+        "source": "PDF 示例账单2.pdf",
+        "updated_at": "2026-12-08T18:11:09+0800",
+        "note": "历史账单：Handling Charge 原始金额 40.00"
+      },
+      {
+        "bill_id": "BILL-1002",
+        "line_id": "BILL-1002-L1",
+        "charge_item": "Handling Charge",
+        "amount": 35.0,
+        "currency": "USD",
+        "payment_term": "COD",
+        "document_type": "Debit Note",
+        "reference_no": "DC-108478",
+        "document_date": "2026-10-24",
+        "issuer": "NEPTUNE SHIPPING LIMITED",
+        "recipient": "CIMC WETRANS INTL LOG CO LTD",
+        "mbl_no": "MAEU275752922",
+        "hbl_no": "CGT260801188",
+        "bl_no": null,
+        "booking_no": null,
+        "vessel": "MARGRETHE MAERSK 635W",
+        "containers": [
+          "MRSU2571577",
+          "TCLU8619685"
+        ],
+        "posting_type": "AR",
+        "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+        "source": "PDF 示例账单2.pdf",
+        "updated_at": null,
+        "note": "同一单据第二条 Handling Charge，用于验证同名费用的金额判别"
+      },
+      {
+        "bill_id": "BILL-2001",
+        "line_id": "BILL-2001-L1",
+        "charge_item": "Handling Charge",
+        "amount": 50.0,
+        "currency": "USD",
+        "payment_term": "PP",
+        "document_type": "Pre-Alert",
+        "reference_no": null,
+        "document_date": "2026-10-20",
+        "issuer": "PILOT AISHIP TECH CO LTD",
+        "recipient": "PLTPLT",
+        "mbl_no": "OOLU4055331281",
+        "hbl_no": null,
+        "bl_no": null,
+        "booking_no": null,
+        "vessel": null,
+        "containers": [
+          "TIIU8975975"
+        ],
+        "posting_type": "AR",
+        "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+        "source": "期初导入（预配账单）",
+        "updated_at": null,
+        "note": "仅提供提单号，用于验证匹配规则 2"
+      },
+      {
+        "bill_id": "BILL-2002",
+        "line_id": "BILL-2002-L1",
+        "charge_item": "On Carriage Charge",
+        "amount": 245.0,
+        "currency": "USD",
+        "payment_term": "CC",
+        "document_type": "Arrival Notice",
+        "reference_no": null,
+        "document_date": "2026-10-26",
+        "issuer": "NEPTUNE SHIPPING LIMITED",
+        "recipient": "CIMC WETRANS INTL LOG CO LTD",
+        "mbl_no": null,
+        "hbl_no": null,
+        "bl_no": "CMDUCHN4053601",
+        "booking_no": null,
+        "vessel": null,
+        "containers": [
+          "SAPU2040689"
+        ],
+        "posting_type": "AR",
+        "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+        "source": "期初导入（到货通知费用）",
+        "updated_at": null,
+        "note": "仅提供提单号，用于验证匹配规则 2"
+      },
+      {
+        "bill_id": "BILL-3001",
+        "line_id": "BILL-3001-L1",
+        "charge_item": "Wharfage Administration Fee",
+        "amount": 5.0,
+        "currency": "USD",
+        "payment_term": null,
+        "document_type": "Invoice",
+        "reference_no": null,
+        "document_date": "2025-10-03",
+        "issuer": "ZIM AMERICAN INTEGRATED SHIPPING SERVICES CO., LLC",
+        "recipient": "ALL AMERICA FORWARDING, INC.",
+        "mbl_no": null,
+        "hbl_no": null,
+        "bl_no": null,
+        "booking_no": "ZIMUNGB1312144",
+        "vessel": null,
+        "containers": [
+          "JKU0450463"
+        ],
+        "posting_type": "AP",
+        "accounting_entity": "ALL AMERICA FORWARDING, INC.",
+        "source": "期初导入（ZIM 账单）",
+        "updated_at": null,
+        "note": "仅提供订舱号，用于验证匹配规则 3"
+      },
+      {
+        "bill_id": "BILL-3002",
+        "line_id": "BILL-3002-L1",
+        "charge_item": "Wharfage",
+        "amount": 21.9,
+        "currency": "USD",
+        "payment_term": null,
+        "document_type": "Invoice",
+        "reference_no": null,
+        "document_date": "2025-10-03",
+        "issuer": "ZIM AMERICAN INTEGRATED SHIPPING SERVICES CO., LLC",
+        "recipient": "ALL AMERICA FORWARDING, INC.",
+        "mbl_no": null,
+        "hbl_no": null,
+        "bl_no": null,
+        "booking_no": null,
+        "vessel": null,
+        "containers": [
+          "JKU0450463"
+        ],
+        "posting_type": "AP",
+        "accounting_entity": "ALL AMERICA FORWARDING, INC.",
+        "source": "期初导入（ZIM 账单）",
+        "updated_at": null,
+        "note": "无订舱号，仅提供箱号+双方+日期+金额，用于验证匹配规则 4"
+      },
+      {
+        "bill_id": "BILL-3003",
+        "line_id": "BILL-3003-L1",
+        "charge_item": "Detention Charge",
+        "amount": 1310.4,
+        "currency": "USD",
+        "payment_term": "COD",
+        "document_type": "Debit Note",
+        "reference_no": "DC-108478",
+        "document_date": "2026-10-24",
+        "issuer": "NEPTUNE SHIPPING LIMITED",
+        "recipient": null,
+        "mbl_no": "MAEU275752922",
+        "hbl_no": "CGT260801188",
+        "bl_no": "MAEU275752922",
+        "booking_no": null,
+        "vessel": "MARGRETHE MAERSK 635W F.DEST. / ETA",
+        "containers": [
+          "MRSU2571577",
+          "TCLU8619685"
+        ],
+        "posting_type": "AR",
+        "accounting_entity": "NEPTUNE SHIPPING LIMITED",
+        "source": "PDF 示例账单2.pdf",
+        "updated_at": null,
+        "note": "由智能账单助手自动新增"
+      }
+    ]
+  }
+}
